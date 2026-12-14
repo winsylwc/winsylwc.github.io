@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chloe Chan — Digital Marketing &amp; Consumer Insights</title>
 <meta name="description" content="Chloe Chan — marketing postgraduate in Hong Kong working across digital campaigns, consumer research, social strategy and marketing analytics.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B0B0B'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial' font-size='28' font-weight='700' fill='%23F4F2ED' text-anchor='middle'%3ECC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FAD6E1'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial' font-size='28' font-weight='700' fill='%23A01137' text-anchor='middle'%3ECC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -14,14 +14,18 @@
   :root{
     --ink:#0B0B0B;
     --ink-soft:#161616;
-    --paper:#F4F2ED;
-    --paper-2:#EAE7DF;
+    --paper:#FDF8F6;
+    --paper-2:#F7EFEA;
+    --pink:#FAD6E1;
+    --pink-2:#F6C3D3;
+    --pink-3:#F2AFC5;
     --red:#FF2B2B;
     --red-deep:#C81E1E;
+    --rose:#A01137;
     --accent:var(--red-deep);
-    --line-dark:rgba(244,242,237,.16);
+    --line-dark:rgba(11,11,11,.16);
     --line-light:rgba(11,11,11,.14);
-    --muted-dark:rgba(244,242,237,.62);
+    --muted-dark:rgba(11,11,11,.66);
     --muted-light:rgba(11,11,11,.58);
     --pad:clamp(1.25rem,5vw,5.5rem);
     --max:1240px;
@@ -50,8 +54,8 @@
   }
   .label::after{content:"";height:1px;background:currentColor;opacity:.35;flex:1;max-width:60px}
 
-  .dark{background:var(--ink);color:var(--paper);--accent:var(--red)}
-  .nav{--accent:var(--red)}
+  .dark{background:var(--pink);color:var(--ink);--accent:var(--rose)}
+  .nav{--accent:var(--rose)}
   .dark .muted{color:var(--muted-dark)}
   .light .muted{color:var(--muted-light)}
   .muted{color:var(--muted-light)}
@@ -59,7 +63,7 @@
   /* ---------- nav ---------- */
   .nav{
     position:fixed;top:0;left:0;right:0;z-index:50;
-    background:rgba(11,11,11,.82);
+    background:rgba(250,214,225,.88);
     -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
     border-bottom:1px solid transparent;
     transition:border-color .3s ease;
@@ -68,19 +72,19 @@
   .nav-in{
     max-width:var(--max);margin:0 auto;padding:.95rem var(--pad);
     display:flex;align-items:center;justify-content:space-between;gap:1.5rem;
-    color:var(--paper);
+    color:var(--ink);
   }
   .mark{font-family:"Inter Tight",sans-serif;font-weight:600;letter-spacing:-.02em;font-size:1rem}
   .mark span{color:var(--accent)}
   .nav-links{display:flex;gap:1.75rem;font-size:.8125rem;letter-spacing:.02em}
-  .nav-links a{color:rgba(244,242,237,.7);transition:color .2s ease}
-  .nav-links a:hover{color:var(--paper)}
+  .nav-links a{color:rgba(11,11,11,.66);transition:color .2s ease}
+  .nav-links a:hover{color:var(--ink)}
   .nav-cta{
     font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;
     border:1px solid var(--line-dark);padding:.55rem .9rem;border-radius:2px;
-    color:var(--paper);transition:background .2s ease,color .2s ease,border-color .2s ease;
+    color:var(--ink);transition:background .2s ease,color .2s ease,border-color .2s ease;
   }
-  .nav-cta:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+  .nav-cta:hover{background:var(--ink);color:var(--pink);border-color:var(--ink)}
   @media (max-width:760px){.nav-links{display:none}}
 
   /* ---------- hero ---------- */
@@ -95,7 +99,7 @@
   }
   .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block}
   .hero-meta{text-align:right;font-size:.8125rem;line-height:1.9;color:var(--muted-dark)}
-  .hero-meta a:hover{color:var(--paper)}
+  .hero-meta a:hover{color:var(--ink)}
 
   h1{
     font-size:clamp(3.4rem,12.5vw,9rem);
@@ -112,16 +116,16 @@
   }
   .hero-copy .lede{
     margin:1.75rem 0 0;max-width:34ch;
-    font-size:clamp(1rem,1.55vw,1.2rem);line-height:1.55;color:rgba(244,242,237,.86);
+    font-size:clamp(1rem,1.55vw,1.2rem);line-height:1.55;color:rgba(11,11,11,.8);
   }
   .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.75rem}
   .hero-photo{margin:0}
   .hero-photo img{
     display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;
-    filter:grayscale(1) contrast(1.04);
-    transition:filter .55s ease;
+    filter:saturate(1.2) contrast(1.03);
+    transition:filter .55s ease,transform .55s ease;
   }
-  .hero-photo:hover img{filter:none}
+  .hero-photo:hover img{filter:saturate(1.38) contrast(1.05);transform:scale(1.012)}
   .hero-photo figcaption{
     display:flex;justify-content:space-between;margin-top:.6rem;
     font-size:.625rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-dark);
@@ -192,11 +196,11 @@
   /* ---------- projects ---------- */
   .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-dark);border:1px solid var(--line-dark)}
   .proj{
-    background:var(--ink);padding:clamp(1.5rem,2.6vw,2.25rem);
+    background:var(--pink-2);padding:clamp(1.5rem,2.6vw,2.25rem);
     display:flex;flex-direction:column;gap:1rem;
     transition:background .3s ease;
   }
-  .proj:hover{background:var(--ink-soft)}
+  .proj:hover{background:var(--pink-3)}
   .proj-num{
     font-family:"Inter Tight",sans-serif;font-size:.75rem;letter-spacing:.16em;
     color:var(--accent);margin:0;
@@ -207,7 +211,7 @@
   }
   .proj-role{font-size:.75rem;letter-spacing:.04em;color:var(--muted-dark);margin:0}
   .proj ul{margin:.25rem 0 0;padding:0;list-style:none;display:grid;gap:.5rem}
-  .proj li{font-size:.875rem;line-height:1.6;color:rgba(244,242,237,.78)}
+  .proj li{font-size:.875rem;line-height:1.6;color:rgba(11,11,11,.78)}
   .proj-stat{
     margin-top:auto;padding-top:1.25rem;border-top:1px solid var(--line-dark);
     display:flex;gap:1.5rem;
