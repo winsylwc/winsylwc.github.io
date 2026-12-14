@@ -179,6 +179,20 @@
   .job:hover{background:var(--paper-2)}
   .job:last-child{border-bottom:1px solid var(--line-light)}
   .job-when{font-size:.75rem;letter-spacing:.06em;color:var(--muted-light);padding-top:.35rem;font-variant-numeric:tabular-nums}
+  .job-side{display:flex;flex-direction:column;align-items:flex-start;gap:.9rem}
+  .job-logo{
+    display:flex;align-items:center;height:22px;
+    opacity:.9;transition:opacity .25s ease;
+  }
+  .job:hover .job-logo{opacity:1}
+  .job-logo img{display:block;width:auto;height:auto;max-width:100%;max-height:22px}
+  .job-logo.wide img{max-height:19px}
+  .job-logo.mark{height:auto}
+  .job-logo.mark span{
+    display:block;font-family:"Inter Tight",sans-serif;font-weight:600;
+    font-size:.6875rem;line-height:1.2;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--ink);white-space:nowrap;
+  }
   .job-co{
     font-family:"Inter Tight",sans-serif;font-size:clamp(1.15rem,2.2vw,1.5rem);
     font-weight:500;letter-spacing:-.02em;margin:0;
@@ -191,7 +205,16 @@
   .job li::before{
     content:"";position:absolute;left:0;top:.62em;width:5px;height:1px;background:var(--accent);
   }
-  @media (max-width:640px){.job{grid-template-columns:1fr;gap:.5rem}.job-when{padding-top:0}}
+  @media (max-width:640px){
+    .job{grid-template-columns:1fr;gap:.5rem}
+    .job-side{gap:.55rem;margin-bottom:.35rem}
+    .job-when{padding-top:0}
+    .job-logo{height:20px}
+    .job-logo img{max-height:20px}
+    .job-logo.wide img{max-height:17px}
+    .job-logo.mark{height:auto}
+    .job-logo.mark span{font-size:.625rem}
+  }
 
   /* ---------- projects ---------- */
   .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-dark);border:1px solid var(--line-dark)}
@@ -441,7 +464,10 @@
 
       <div class="reveal">
         <article class="job">
-          <div class="job-when">Jun — Aug 2025</div>
+          <div class="job-side">
+            <div class="job-when">Jun — Aug 2025</div>
+            <div class="job-logo wide"><img src="assets/logos/loreal.svg" alt="L'Oréal" loading="lazy" decoding="async"></div>
+          </div>
           <div>
             <h3 class="job-co">L'Oréal Hong Kong</h3>
             <p class="job-role">Marketing Intern — Consumer Products Division · Hong Kong SAR</p>
@@ -454,7 +480,10 @@
         </article>
 
         <article class="job">
-          <div class="job-when">Jun — Aug 2024</div>
+          <div class="job-side">
+            <div class="job-when">Jun — Aug 2024</div>
+            <div class="job-logo wide"><img src="assets/logos/hsbc.svg" alt="HSBC" loading="lazy" decoding="async"></div>
+          </div>
           <div>
             <h3 class="job-co">HSBC Hong Kong</h3>
             <p class="job-role">Digital Marketing Intern — Wealth and Personal Banking · Hong Kong SAR</p>
@@ -467,7 +496,10 @@
         </article>
 
         <article class="job">
-          <div class="job-when">Jun — Aug 2023</div>
+          <div class="job-side">
+            <div class="job-when">Jun — Aug 2023</div>
+            <div class="job-logo wide"><img src="assets/logos/ogilvy.svg" alt="Ogilvy" loading="lazy" decoding="async"></div>
+          </div>
           <div>
             <h3 class="job-co">Ogilvy Hong Kong</h3>
             <p class="job-role">Account Management Intern · Hong Kong SAR</p>
@@ -480,7 +512,10 @@
         </article>
 
         <article class="job">
-          <div class="job-when">Sep 2022 — May 2023</div>
+          <div class="job-side">
+            <div class="job-when">Sep 2022 — May 2023</div>
+            <div class="job-logo mark"><span>Harbour &amp; Pine</span></div>
+          </div>
           <div>
             <h3 class="job-co">Harbour &amp; Pine Coffee</h3>
             <p class="job-role">Part-time Social Media and Community Assistant · Hong Kong SAR</p>
