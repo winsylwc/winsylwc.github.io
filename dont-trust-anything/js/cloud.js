@@ -70,7 +70,7 @@
   async function submitNow(profile) {
     if (!ready() || !profile || !profile.uid || !profile.nameSet) return;
     const data = {
-      pid: profile.uid,
+      // the row id is the profile uid, so no separate pid column is stored
       name: profile.name.slice(0, 12),
       animal: profile.animal,
       clears: profile.clears,
@@ -105,7 +105,7 @@
       return JSON.parse(doc.payload);
     } catch (e) { /* not created yet — compute it */ }
 
-    const pick = d => ({ pid: d.pid, name: d.name, animal: d.animal, clears: d.clears, coins: d.coins, bestPct: d.bestPct });
+    const pick = d => ({ pid: d.$id, name: d.name, animal: d.animal, clears: d.clears, coins: d.coins, bestPct: d.bestPct });
     const [byClears, byCoins] = await Promise.all([
       db.listDocuments(CFG.db, CFG.players, [Appwrite.Query.orderDesc('clears'), Appwrite.Query.limit(CFG.topN)]),
       db.listDocuments(CFG.db, CFG.players, [Appwrite.Query.orderDesc('coins'), Appwrite.Query.limit(CFG.topN)])
