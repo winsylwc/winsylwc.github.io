@@ -15,9 +15,14 @@
     return I && I.pickLang ? I.pickLang() : 'zh-CN';
   }
 
+  function makeUid() {
+    if (typeof global.crypto !== 'undefined' && global.crypto.randomUUID) return global.crypto.randomUUID();
+    return 'p' + Math.random().toString(36).slice(2) + Date.now().toString(36);
+  }
   function defaultProfile() {
     return {
       version: 2,
+      uid: makeUid(),   // stable player id — also the row id on the global board
       name: '',
       nameSet: false,
       lang: pickDefaultLang(),
@@ -133,6 +138,7 @@
 
   function sanitize(profile) {
     const p = Object.assign(defaultProfile(), profile || {});
+    if (typeof p.uid !== 'string' || p.uid.length < 8) p.uid = makeUid();
     if (typeof p.name !== 'string') p.name = '';
     p.name = p.name.trim().slice(0, 12);
     const I = DTA.I18n;

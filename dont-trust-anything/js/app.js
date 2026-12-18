@@ -23,7 +23,7 @@
   function colorById(id) { return C.MACARON.find(c => c.id === id) || C.MACARON[0]; }
   function currentEnv() { return C.ENVS.find(e => e.id === App.state.selectedEnv) || C.ENVS[0]; }
   function newSeed() { const s = ((Date.now() & 0xffffffff) ^ Math.floor(Math.random() * 0xffffffff)) >>> 0; return s || 1; }
-  function persist() { Storage.saveProfile(App.profile); }
+  function persist() { Storage.saveProfile(App.profile); if (DTA.Cloud) DTA.Cloud.submit(App.profile); }
   function lookLabel() {
     const p = App.profile, a = animalById(p.animal);
     const h = p.head.on ? `${accById('head', p.head.id).name}·${colorById(p.head.color).name}` : t('dress.nohead');
@@ -146,11 +146,56 @@
   }
 
   // ---------------------------------------------------------------------------
+  // Leaderboard view — global snapshot (Appwrite) when reachable, else the
+  // built-in simulated board. Same shape either way.
+  // ---------------------------------------------------------------------------
+  function nextMidnightLocal() {
+    const d = new Date();
+    return new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1).getTime();
+  }
+  function cloudBoardView(cloud) {
+    const p = App.profile;
+    const toRow = e => ({
+      id: e.pid, name: String(e.name || '').slice(0, 12) || '?', animal: e.animal,
+      clears: Math.max(0, e.clears | 0), coins: Math.max(0, e.coins | 0), bestPct: Math.max(0, Math.min(100, e.bestPct | 0)),
+      title: Storage.bestTitleForPct(e.bestPct | 0), isPlayer: false
+    });
+    const sorters = {
+      clears: (a, b) => b.clears - a.clears || b.coins - a.coins || a.name.localeCompare(b.name),
+      coins: (a, b) => b.coins - a.coins || b.clears - a.clears || a.name.localeCompare(b.name)
+    };
+    const view = { nextUpdate: nextMidnightLocal() };
+    for (const key of ['clears', 'coins']) {
+      const list = (cloud[key] || []).filter(e => e && e.pid !== p.uid).map(toRow);
+      list.push({
+        id: 'player', name: p.name || t('ui.unnamed', '未命名小兽'), animal: p.animal,
+        clears: p.clears, coins: p.totalCoins, bestPct: p.bestPct,
+        title: Storage.bestTitleForPct(p.bestPct), isPlayer: true
+      });
+      list.sort(sorters[key]);
+      list.forEach((e, i) => { e.rank = i + 1; });
+      view[key] = list;
+    }
+    view.totalPlayers = Math.max(cloud.total || 0, view.clears.length, view.coins.length);
+    view.playerRankClears = view.clears.find(e => e.isPlayer).rank;
+    view.playerRankCoins = view.coins.find(e => e.isPlayer).rank;
+    return view;
+  }
+  async function boardView() {
+    if (DTA.Cloud && DTA.Cloud.ready()) {
+      try {
+        const cloud = await DTA.Cloud.getBoard();
+        if (cloud) return cloudBoardView(cloud);
+      } catch (e) { /* fall back to the local board */ }
+    }
+    return Storage.getLeaderboard(App.profile);
+  }
+
+  // ---------------------------------------------------------------------------
   // Home
   // ---------------------------------------------------------------------------
   function renderHome() {
     const p = App.profile, env = currentEnv();
-    const board = Storage.getLeaderboard(p);
     setText('stat-clears', p.clears);
     setText('stat-coins', U.formatNum(p.totalCoins));
     setText('stat-best', U.formatNum(p.bestCoins));
@@ -158,7 +203,7 @@
     setText('stage-level-pill', t('home.next', { n: p.clears + 1 }));
     setText('stage-env-pill', `${env.icon} ${env.name}`);
     setText('home-char-name', lookLabel());
-    setText('home-rank-badge', t('home.rankbadge', { c: board.playerRankClears, g: board.playerRankCoins }));
+    boardView().then(view => setText('home-rank-badge', t('home.rankbadge', { c: view.playerRankClears, g: view.playerRankCoins })));
     setTipText();
     App.state.tipT = performance.now() / 1000;
     updateTopbar();
@@ -535,8 +580,8 @@
   // ---------------------------------------------------------------------------
   // Ranking modal
   // ---------------------------------------------------------------------------
-  function renderRank() {
-    const board = Storage.getLeaderboard(App.profile);
+  async function renderRank() {
+    const board = await boardView();
     const tab = App.state.rankTab;
     const list = tab === 'clears' ? board.clears : board.coins;
     document.querySelectorAll('.rank-tab').forEach(b => b.classList.toggle('active', b.dataset.rankTab === tab));
@@ -932,6 +977,14 @@
     renderSoundBtn();
     updateTopbar();
     showScreen('home');
+    // Connect the global leaderboard in the background; UI falls back to the
+    // built-in board until (and unless) the connection succeeds.
+    if (DTA.Cloud) DTA.Cloud.init().then(ok => {
+      if (!ok) return;
+      DTA.Cloud.submit(App.profile, true);
+      if (App.state.screen === 'home') renderHome();
+      if (App.state.modal === 'rank') renderRank();
+    });
     if (!App.profile.langSet) {
       setTimeout(() => openLangModal(true), 360);
     } else if (!App.profile.nameSet) {
