@@ -274,8 +274,10 @@
       title: bestTitleForPct(p.bestPct),
       isPlayer: true
     });
-    const byClears = entries.slice().sort((a, b) => b.clears - a.clears || b.coins - a.coins || (b.isPlayer ? 1 : 0) - (a.isPlayer ? 1 : 0) || a.name.localeCompare(b.name));
-    const byCoins = entries.slice().sort((a, b) => b.coins - a.coins || b.clears - a.clears || (b.isPlayer ? 1 : 0) - (a.isPlayer ? 1 : 0) || a.name.localeCompare(b.name));
+    // Clone per list: both share the same entry objects, so writing `rank`
+    // into one list must not clobber the ordering of the other.
+    const byClears = entries.map(e => Object.assign({}, e)).sort((a, b) => b.clears - a.clears || b.coins - a.coins || (b.isPlayer ? 1 : 0) - (a.isPlayer ? 1 : 0) || a.name.localeCompare(b.name));
+    const byCoins = entries.map(e => Object.assign({}, e)).sort((a, b) => b.coins - a.coins || b.clears - a.clears || (b.isPlayer ? 1 : 0) - (a.isPlayer ? 1 : 0) || a.name.localeCompare(b.name));
     byClears.forEach((e, i) => { e.rank = i + 1; });
     byCoins.forEach((e, i) => { e.rank = i + 1; });
     return {
