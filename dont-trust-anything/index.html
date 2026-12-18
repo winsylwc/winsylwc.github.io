@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#FFE9F1">
+  <title>Don't Trust Anything!</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <!-- decorative pastel background -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+    <span class="doodle d1">✦</span><span class="doodle d2">●</span><span class="doodle d3">✿</span><span class="doodle d4">▲</span><span class="doodle d5">✦</span><span class="doodle d6">◆</span>
+    <span class="bg-dots"></span>
+  </div>
+
+  <!-- ============================== HOME ============================== -->
+  <section id="screen-home" class="screen active">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">!</span>
+        <span class="brand-name" data-i18n="doc.title">Don't Trust Anything!</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="lang-btn js-lang-btn" type="button" title="语言" aria-label="语言" data-i18n-title="ui.lang" data-i18n-aria="ui.lang"><span class="lang-globe">🌐</span><span class="js-lang-label">简体中文</span></button>
+        <button class="icon-btn js-sound-btn" type="button" aria-label="音效开关" data-i18n-aria="ui.sound.aria">🔊</button>
+        <button class="player-chip js-open-name" type="button" title="点击修改名字" data-i18n-title="ui.name.edit">
+          <canvas class="top-avatar js-top-avatar" width="40" height="40"></canvas>
+          <span class="top-name js-top-name" data-i18n="ui.unnamed">未命名小兽</span>
+          <span class="chip-edit">✎</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="home-main">
+      <div class="hero-left">
+        <h1 class="logo" aria-label="Don't Trust Anything!">
+          <span class="logo-line l1">Don't</span>
+          <span class="logo-line l2">Trust</span>
+          <span class="logo-line l3">Anything!</span>
+        </h1>
+        <p class="hero-sub" data-i18n="home.sub">看起来越安全的地方，越藏着惊喜。路上的每一块地砖、每一枚金币，都可能有自己的想法。</p>
+        <div class="hero-actions">
+          <button id="btn-play" class="btn btn-primary btn-xl" type="button"><span class="play-tri">▶</span> <span data-i18n="home.play">开始闯关</span></button>
+          <button id="btn-dress" class="btn btn-soft" type="button"><span class="ico">🎀</span> <span data-i18n="home.dress">角色装扮</span></button>
+          <button id="btn-rank" class="btn btn-soft" type="button"><span class="ico">🏆</span> <span data-i18n="home.rank">排行榜</span></button>
+          <button id="btn-help" class="btn btn-ghost" type="button"><span class="ico">？</span> <span data-i18n="home.help">玩法说明</span></button>
+        </div>
+        <div class="stats-row">
+          <div class="stat-card"><span class="stat-ico">🏁</span><div><b id="stat-clears">0</b><small data-i18n="home.stat.clears">已通关</small></div></div>
+          <div class="stat-card"><span class="stat-ico">🪙</span><div><b id="stat-coins">0</b><small data-i18n="home.stat.coins">累计金币</small></div></div>
+          <div class="stat-card"><span class="stat-ico">⭐</span><div><b id="stat-best">0</b><small data-i18n="home.stat.best">最高单局</small></div></div>
+          <div class="stat-card"><span class="stat-ico">💥</span><div><b id="stat-deaths">0</b><small data-i18n="home.stat.deaths">累计阵亡</small></div></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="stage-card">
+          <div class="stage-top">
+            <span class="pill" id="stage-level-pill">下一关 · 第 1 关</span>
+            <span class="pill pill-env" id="stage-env-pill">🌼 草原</span>
+          </div>
+          <canvas id="home-stage" width="380" height="380" aria-label="当前角色预览"></canvas>
+          <div class="stage-bubble" id="home-tip">金币越紫，越有问题。</div>
+          <div class="stage-name" id="home-char-name">猫猫 · 贝雷帽 + 围巾</div>
+          <div class="rank-mini" id="home-rank-badge">🏆 通关榜 #13</div>
+          <button class="stage-edit" id="btn-dress-2" type="button"><span data-i18n="home.editlook">换装</span> ✎</button>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <!-- ============================== DRESS ============================== -->
+  <section id="screen-dress" class="screen">
+    <header class="topbar">
+      <button class="back-btn" type="button" data-go-home>← <span data-i18n="ui.back">大厅</span></button>
+      <div class="topbar-title" data-i18n="dress.title">角色装扮</div>
+      <div class="topbar-actions">
+        <button class="lang-btn js-lang-btn" type="button" title="语言" aria-label="语言" data-i18n-title="ui.lang" data-i18n-aria="ui.lang"><span class="lang-globe">🌐</span><span class="js-lang-label">简体中文</span></button>
+        <button class="icon-btn js-sound-btn" type="button" aria-label="音效开关" data-i18n-aria="ui.sound.aria">🔊</button>
+        <button class="player-chip js-open-name" type="button" title="点击修改名字" data-i18n-title="ui.name.edit">
+          <canvas class="top-avatar js-top-avatar" width="40" height="40"></canvas>
+          <span class="top-name js-top-name" data-i18n="ui.unnamed">未命名小兽</span>
+          <span class="chip-edit">✎</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="dress-main">
+      <aside class="dress-preview">
+        <div class="preview-card">
+          <span class="preview-tag" data-i18n="dress.live">实时预览</span>
+          <canvas id="dress-stage" width="380" height="380" aria-label="角色装扮预览"></canvas>
+          <div class="preview-name" id="dress-name">猫猫</div>
+          <div class="preview-sub" id="dress-desc">贝雷帽 · 红 / 围巾 · 黄</div>
+          <div class="preview-actions">
+            <button id="btn-preview-jump" class="btn btn-soft btn-sm" type="button" data-i18n="dress.jump">跳一下</button>
+            <button id="btn-random-look" class="btn btn-soft btn-sm" type="button"><span>🎲</span> <span data-i18n="dress.random">随机搭配</span></button>
+          </div>
+        </div>
+        <div class="autosave-note" id="autosave-note" data-i18n="dress.autosave">✓ 选择会自动保存，并应用到之后的每一局</div>
+      </aside>
+
+      <div class="dress-panels">
+        <section class="panel">
+          <div class="panel-head">
+            <h2><span data-i18n="dress.choose">选择角色</span> <span class="count-chip" data-i18n="dress.animalcount">11 只</span></h2>
+            <span class="panel-hint" data-i18n="dress.choosehint">每一只都有自己的翻车风格</span>
+          </div>
+          <div id="animal-grid" class="animal-grid"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2><span data-i18n="dress.head">头饰</span> <span class="count-chip" data-i18n="dress.pick1">5 选 1</span></h2>
+            <label class="switch"><input type="checkbox" id="head-on"><span class="slider"></span><span class="switch-label" data-i18n="dress.wear">佩戴</span></label>
+          </div>
+          <div id="head-grid" class="acc-grid"></div>
+          <div id="head-colors" class="color-row"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2><span data-i18n="dress.neck">颈饰</span> <span class="count-chip" data-i18n="dress.pick1">5 选 1</span></h2>
+            <label class="switch"><input type="checkbox" id="neck-on"><span class="slider"></span><span class="switch-label" data-i18n="dress.wear">佩戴</span></label>
+          </div>
+          <div id="neck-grid" class="acc-grid"></div>
+          <div id="neck-colors" class="color-row"></div>
+        </section>
+
+        <div class="dress-footer">
+          <button id="btn-dress-done" class="btn btn-primary btn-lg" type="button" data-i18n="dress.save">保存并返回大厅</button>
+          <button id="btn-dress-play" class="btn btn-soft btn-lg" type="button"><span data-i18n="dress.goplay">就这样去闯关</span> →</button>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <!-- ============================== ENV SELECT ============================== -->
+  <section id="screen-env" class="screen">
+    <header class="topbar">
+      <button class="back-btn" type="button" data-go-home>← <span data-i18n="ui.back">大厅</span></button>
+      <div class="topbar-title" data-i18n="env.title">选择世界</div>
+      <div class="topbar-actions">
+        <button class="lang-btn js-lang-btn" type="button" title="语言" aria-label="语言" data-i18n-title="ui.lang" data-i18n-aria="ui.lang"><span class="lang-globe">🌐</span><span class="js-lang-label">简体中文</span></button>
+        <button class="icon-btn js-sound-btn" type="button" aria-label="音效开关" data-i18n-aria="ui.sound.aria">🔊</button>
+        <button class="player-chip js-open-name" type="button" title="点击修改名字" data-i18n-title="ui.name.edit">
+          <canvas class="top-avatar js-top-avatar" width="40" height="40"></canvas>
+          <span class="top-name js-top-name" data-i18n="ui.unnamed">未命名小兽</span>
+          <span class="chip-edit">✎</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="env-main">
+      <div class="env-head">
+        <div>
+          <h1 data-i18n="env.h1">这次去哪儿被骗？</h1>
+          <p data-i18n="env.sub">每局开始前都可以自由选择世界。通关越多，路线越长、陷阱越狡猾。</p>
+        </div>
+      </div>
+
+      <div id="env-grid" class="env-grid"></div>
+
+      <div class="env-footer">
+        <div class="env-selected-info">
+          <div class="env-selected-title" id="env-selected-title">🌼 草原</div>
+          <div class="env-selected-desc" id="env-selected-desc"></div>
+        </div>
+        <button id="btn-start-level" class="btn btn-primary btn-xl" type="button">进入第 1 关 →</button>
+      </div>
+    </main>
+  </section>
+
+  <!-- ============================== GAME ============================== -->
+  <section id="screen-game" class="screen screen-game">
+    <div class="game-frame" id="game-frame">
+      <canvas id="game-canvas" width="1280" height="720" aria-label="游戏画面"></canvas>
+
+      <div id="game-hud">
+        <div class="hud-top">
+          <div class="hud-left">
+            <div class="hud-pill hud-level">
+              <span class="hud-badge" id="hud-level-badge">第 1 关</span>
+              <span id="hud-env-name">草原</span>
+              <span class="hud-sep">·</span>
+              <span id="hud-tier">Lv.0 新手散步</span>
+            </div>
+          </div>
+          <div class="hud-center">
+            <div class="hud-progress-wrap">
+              <div class="hud-progress-labels"><span id="hud-dist">0 / 150m</span><span data-i18n="hud.progress">冒险进度</span></div>
+              <div class="hud-progress">
+                <div class="hud-progress-fill" id="hud-progress-fill"></div>
+                <div class="hud-flag-marker" id="hud-flag-marker">⚑</div>
+                <div class="hud-player-dot" id="hud-player-dot"></div>
+              </div>
+            </div>
+          </div>
+          <div class="hud-right">
+            <div class="hud-pill hud-coins"><span class="coin-ico"></span><b id="hud-coins">0</b></div>
+            <div class="hud-pill hud-deaths"><span>💀</span><b id="hud-deaths">0</b></div>
+            <div class="hud-pill hud-time" id="hud-time">0:00</div>
+            <button id="hud-pause" class="hud-btn" type="button" title="暂停 (Esc)" data-i18n-title="hud.pause.title">Ⅱ</button>
+          </div>
+        </div>
+        <div id="hud-chips" class="hud-chips"></div>
+      </div>
+
+      <!-- intro -->
+      <div id="overlay-intro" class="overlay hidden">
+        <div class="modal-card intro-card">
+          <div class="intro-kicker" id="intro-kicker">第 1 关 · 草原</div>
+          <h2 id="intro-title">先别信眼前的地面。</h2>
+          <p id="intro-desc">粉蓝色的冰原上，连雪花都可能是同伙。</p>
+          <div class="intro-stats intro-stats-2">
+            <div><b id="intro-length">150m</b><span data-i18n="intro.length">路线长度</span></div>
+            <div><b id="intro-tier">Lv.0</b><span data-i18n="intro.tier">难度等级</span></div>
+          </div>
+          <div class="intro-actions">
+            <button id="btn-intro-start" class="btn btn-primary btn-xl" type="button"><span data-i18n="intro.start">出发！</span> <small data-i18n="intro.space">空格 / Enter</small></button>
+            <button id="btn-intro-back" class="btn btn-ghost" type="button" data-i18n="intro.back">换个世界</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- pause -->
+      <div id="overlay-pause" class="overlay hidden">
+        <div class="modal-card pause-card">
+          <div class="overlay-emoji">⏸</div>
+          <h2 data-i18n="pause.title">暂停中</h2>
+          <p data-i18n="pause.sub">陷阱们也暂停了，但它们还在原地等你。</p>
+          <div class="overlay-actions-col">
+            <button id="btn-pause-resume" class="btn btn-primary btn-lg" type="button" data-i18n="pause.resume">继续冒险</button>
+            <button id="btn-pause-retry" class="btn btn-soft" type="button"><span data-i18n="pause.retry">重新挑战本关</span> <small data-i18n="pause.retrynote">计 1 次阵亡</small></button>
+            <button id="btn-pause-sound" class="btn btn-ghost" type="button">音效：开</button>
+            <button id="btn-pause-lang" class="btn btn-ghost" type="button"><span>🌐</span> <span data-i18n="pause.lang">语言</span></button>
+            <button id="btn-pause-home" class="btn btn-ghost" type="button" data-i18n="pause.home">放弃并返回大厅</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- dead -->
+      <div id="overlay-dead" class="overlay hidden">
+        <div class="modal-card dead-card">
+          <div class="dead-emoji" id="dead-emoji">💥</div>
+          <div class="dead-kicker" data-i18n="dead.kicker">又中招了！</div>
+          <h2 id="dead-title">地面突然冒出尖刺！</h2>
+          <p id="dead-tip">提示：……</p>
+          <div class="dead-stats">
+            <div><b id="dead-count">1</b><span data-i18n="dead.count">本关已阵亡</span></div>
+            <div><b id="dead-lost">0</b><span data-i18n="dead.lost">本次损失金币</span></div>
+          </div>
+          <div class="overlay-actions">
+            <button id="btn-dead-retry" class="btn btn-primary btn-xl" type="button"><span data-i18n="dead.retry">再来一次</span> <small data-i18n="dead.key">空格 / R</small></button>
+            <button id="btn-dead-home" class="btn btn-ghost" type="button" data-i18n="dead.home">返回大厅</button>
+          </div>
+          <div class="dead-note" data-i18n="dead.note">地图不会变，陷阱位置也不会变。无限重试，直到你摸清它。</div>
+        </div>
+      </div>
+
+      <!-- complete -->
+      <div id="overlay-complete" class="overlay hidden">
+        <div class="modal-card result-card" id="result-card">
+          <div class="result-left">
+            <div class="rating-ring" id="rating-ring">
+              <svg viewBox="0 0 140 140" aria-hidden="true">
+                <circle class="ring-bg" cx="70" cy="70" r="58"></circle>
+                <circle class="ring-fg" id="ring-fg" cx="70" cy="70" r="58"></circle>
+              </svg>
+              <div class="ring-center"><b id="rating-pct">100%</b><span data-i18n="res.rating">靠谱度</span></div>
+            </div>
+            <div class="rating-emoji" id="rating-emoji">👁</div>
+          </div>
+          <div class="result-right">
+            <div class="result-kicker" id="res-kicker">第 1 关 · 草原 · 通关！</div>
+            <h2 id="rating-title">开了上帝视角的神人</h2>
+            <p id="rating-comment">陷阱还没反应过来，你已经站在终点旗旁边了。</p>
+            <div class="result-stats">
+              <div><span data-i18n="res.deaths">阵亡次数</span><b id="res-deaths">0</b></div>
+              <div><span data-i18n="res.coins">本局金币（已入账）</span><b id="res-coins" class="gold">+0</b></div>
+              <div><span data-i18n="res.time">用时</span><b id="res-time">0:00</b></div>
+              <div><span data-i18n="res.length">路线长度</span><b id="res-length">150m</b></div>
+              <div><span data-i18n="res.tier">难度等级</span><b id="res-tier">Lv.0</b></div>
+            </div>
+            <div class="result-next" id="res-next"></div>
+            <div class="overlay-actions">
+              <button id="btn-next-level" class="btn btn-primary btn-lg" type="button"><span data-i18n="res.nextbtn">下一关</span> → <small>Enter</small></button>
+              <button id="btn-change-env" class="btn btn-soft" type="button" data-i18n="res.changeenv">换个世界</button>
+              <button id="btn-result-home" class="btn btn-ghost" type="button" data-i18n="res.home">返回大厅</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="game-toast" class="game-toast hidden"></div>
+
+      <div class="touch-controls" id="touch-controls">
+        <div class="touch-pad" id="touch-pad" role="group" aria-label="拖动方向区" data-i18n-aria="hud.touch.pad">
+          <span class="pad-arrow pa-l">◀</span><span class="pad-arrow pa-r">▶</span>
+          <span class="pad-arrow pa-u">▲</span><span class="pad-arrow pa-d">▼</span>
+          <span class="pad-knob" id="pad-knob"></span>
+        </div>
+        <div class="touch-group pad-buttons">
+          <button class="touch-btn" type="button" data-touch="left" aria-label="向左" data-i18n-aria="hud.touch.left">◀</button>
+          <button class="touch-btn" type="button" data-touch="right" aria-label="向右" data-i18n-aria="hud.touch.right">▶</button>
+        </div>
+        <div class="touch-group">
+          <button class="touch-btn touch-jump" type="button" data-touch="jump" aria-label="跳跃" data-i18n-aria="hud.touch.jump" data-i18n="hud.touch.jump">跳</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== NAME MODAL ============================== -->
+  <div id="modal-name" class="modal hidden">
+    <div class="modal-card name-card">
+      <div class="modal-emoji">🐾</div>
+      <h2 id="name-modal-title">欢迎来到 Don't Trust Anything!</h2>
+      <p id="name-modal-sub">先给自己起个名字吧。它会出现在排行榜上，之后随时可以改。</p>
+      <div class="name-input-wrap" id="name-input-wrap">
+        <input id="name-input" type="text" maxlength="12" placeholder="例如：不信任任何人的小狐狸" autocomplete="off" spellcheck="false">
+        <span id="name-count">0/12</span>
+      </div>
+      <div class="name-suggest" id="name-suggest"></div>
+      <div class="overlay-actions">
+        <button id="btn-name-save" class="btn btn-primary btn-lg" type="button" data-i18n="name.save">保存名字</button>
+        <button id="btn-name-cancel" class="btn btn-ghost" type="button" data-i18n="name.cancel">取消</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================== RANK MODAL ============================== -->
+  <div id="modal-rank" class="modal hidden">
+    <div class="modal-card rank-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="关闭" data-i18n-aria="ui.close">✕</button>
+      <div class="modal-head">
+        <div>
+          <h2 data-i18n="rank.title">冒险者排行榜</h2>
+          <p data-i18n="rank.sub">看看谁最不怕被骗——榜单里也有你！</p>
+        </div>
+        <button id="btn-rank-rename" class="btn btn-soft btn-sm" type="button"><span>✎</span> <span data-i18n="rank.rename">改名字</span></button>
+      </div>
+      <div class="rank-tabs">
+        <button class="rank-tab active" type="button" data-rank-tab="clears"><span>🏁</span> <span data-i18n="rank.tab.clears">通关榜</span></button>
+        <button class="rank-tab" type="button" data-rank-tab="coins"><span>🪙</span> <span data-i18n="rank.tab.coins">金币榜</span></button>
+      </div>
+      <div class="rank-summary" id="rank-summary"></div>
+      <div id="rank-body" class="rank-body"></div>
+      <div class="rank-note"><span class="rank-note-clock">🕘</span> <span data-i18n="rank.note">榜单每天 00:00 更新一次；你的通关数和金币会即时同步到榜上。</span></div>
+    </div>
+  </div>
+
+  <!-- ============================== HELP MODAL ============================== -->
+  <div id="modal-help" class="modal hidden">
+    <div class="modal-card help-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="关闭" data-i18n-aria="ui.close">✕</button>
+      <div class="modal-head">
+        <div>
+          <h2 data-i18n="help.title">玩法说明</h2>
+          <p data-i18n="help.sub">别信任何东西——包括这份说明。但下面这些操作是真的。</p>
+        </div>
+      </div>
+      <div class="help-body">
+        <div class="help-cols">
+          <div class="help-rule"><b><span>🎮</span> <span data-i18n="help.controls.title">操作</span></b><p data-i18n-html="help.controls.body"><kbd>A</kbd> / <kbd>←</kbd> 向左，<kbd>D</kbd> / <kbd>→</kbd> 向右，<kbd>空格</kbd> / <kbd>W</kbd> / <kbd>↑</kbd> 跳跃（按住跳得更高）。<kbd>R</kbd> 重新挑战，<kbd>Esc</kbd> 暂停。手机可用屏幕按钮。</p></div>
+        </div>
+        <h3 class="help-h3" data-i18n="help.rating.title">评分阶级</h3>
+        <p class="help-intro" data-i18n="help.rating.intro">通关后按本关阵亡次数自动给出靠谱度与称号，阵亡越多阶级越低：</p>
+        <div class="rating-table" id="help-rating"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================== LANGUAGE MODAL ============================== -->
+  <div id="modal-lang" class="modal hidden">
+    <div class="modal-card lang-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="关闭" data-i18n-aria="ui.close">✕</button>
+      <div class="modal-head">
+        <div>
+          <h2 data-i18n="lang.title">选择语言</h2>
+          <p id="lang-sub" data-i18n="lang.sub">随时可以切换，界面文字会立刻更新。</p>
+        </div>
+      </div>
+      <div class="lang-grid" id="lang-grid"></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/lang/zh-CN.js"></script>
+<script src="js/lang/zh-TW.js"></script>
+<script src="js/lang/en-US.js"></script>
+<script src="js/lang/en-GB.js"></script>
+<script src="js/lang/ja.js"></script>
+<script src="js/lang/ko.js"></script>
+<script src="js/lang/fr.js"></script>
+<script src="js/lang/es.js"></script>
+<script src="js/lang/it.js"></script>
+<script src="js/lang/th.js"></script>
+<script src="js/lang/de.js"></script>
+<script src="js/config.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/character.js"></script>
+<script src="js/environments.js"></script>
+<script src="js/routes.js"></script>
+<script src="js/generator.js"></script>
+<script src="js/game.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
