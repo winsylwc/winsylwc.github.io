@@ -128,7 +128,10 @@
     ['european', '欧式建筑', 'EURO ARCH', '🏰', '奶油色老城', '白鸽', 'dove', '#F3A6B8', '#FFD98A', 'linear-gradient(135deg,#FFE6EC,#FFEBD2)', '奶油色石砖、拱窗和花箱组成的小城街景。'],
     ['ruins', '遗址', 'RUINS', '🗿', '藤蔓与古石', '蝙蝠', 'bat', '#79C99E', '#E0C36A', 'linear-gradient(135deg,#DDF5E4,#CBEBD8)', '被藤蔓轻轻盖住的古代石台，安静又古老。'],
     ['space', '宇宙', 'COSMOS', '🪐', '星云与陨石', '小飞碟', 'ufo', '#B49CFF', '#FF9EDB', 'linear-gradient(135deg,#E4D9FF,#FFD9F2)', '漂浮在星云里的陨石平台，四周满是星星。'],
-    ['tech', '科技世界', 'TECH WORLD', '⚡', '霓虹实验室', '无人机', 'drone', '#5FE3F0', '#FF7EDB', 'linear-gradient(135deg,#D5F6FF,#E9DBFF)', '全息霓虹的实验室，地板亮得像会发光。']
+    ['tech', '科技世界', 'TECH WORLD', '⚡', '霓虹实验室', '无人机', 'drone', '#5FE3F0', '#FF7EDB', 'linear-gradient(135deg,#D5F6FF,#E9DBFF)', '全息霓虹的实验室，地板亮得像会发光。'],
+    ['sky', '天际', 'SKYLINE', '🌤', '云上与彩虹', '风鸢', 'kite', '#9FD8FF', '#FFC6E8', 'linear-gradient(135deg,#CDEEFF,#FBE1F4)', '软绵绵的云海铺满天际，彩虹横跨远方，风里飘着小小的纸鸢。'],
+    ['abyss', '深渊', 'ABYSS', '🕳', '发光的深井', '幽火', 'wisp', '#A98BFF', '#4FE0D0', 'linear-gradient(135deg,#3D2A70,#163A54)', '深不见底的幽蓝深渊，发光的晶石在暗涌里静静闪烁。'],
+    ['cave', '洞穴', 'CAVERN', '🦇', '钟乳石洞窟', '萤火虫', 'glowbug', '#F3C77E', '#8FE0B8', 'linear-gradient(135deg,#5A4438,#2E3B42)', '布满钟乳石的暖色洞穴，萤火虫与蘑菇在岩壁间微微发光。']
   ];
   const ENVS = ENV_RAW.map(function (r) {
     const id = r[0];

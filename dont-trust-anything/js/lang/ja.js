@@ -93,6 +93,9 @@
     'intro.title.ruins': 'ツタと古い石',
     'intro.title.space': '星雲と隕石',
     'intro.title.tech': 'ネオンラボ',
+    'intro.title.sky': '雲と虹',
+    'intro.title.abyss': '光る深井戸',
+    'intro.title.cave': '鍾乳石の洞窟',
 
     'pause.title': '一時停止中',
     'pause.sub': 'トラップも休憩中。でもその場でちゃんと待ってる。',
@@ -257,6 +260,9 @@
     'env.ruins.name': '遺跡', 'env.ruins.tag': 'ツタと古い石', 'env.ruins.hazard': 'コウモリ', 'env.ruins.desc': 'ツタに覆われた古代の石台。静かでとても古い場所。',
     'env.space.name': '宇宙', 'env.space.tag': '星雲と隕石', 'env.space.hazard': '小さなUFO', 'env.space.desc': '星雲に浮かぶ隕石の足場。周りは星でいっぱい。',
     'env.tech.name': 'テックワールド', 'env.tech.tag': 'ネオンラボ', 'env.tech.hazard': 'ドローン', 'env.tech.desc': 'ホログラムのネオンラボ。床まで光っているようです。',
+    'env.sky.name': 'スカイライン', 'env.sky.tag': '雲と虹', 'env.sky.hazard': '凧', 'env.sky.desc': 'ふわふわの雲海が空いっぱいに広がり、遠くに虹、風には小さな凧。',
+    'env.abyss.name': '深淵', 'env.abyss.tag': '光る深井戸', 'env.abyss.hazard': '鬼火', 'env.abyss.desc': '底の見えない青い深淵。暗い流れの中で光る結晶が静かにきらめく。',
+    'env.cave.name': '洞窟', 'env.cave.tag': '鍾乳石の洞窟', 'env.cave.hazard': 'ホタル', 'env.cave.desc': '鍾乳石だらけの暖かい洞窟。岩壁でホタルとキノコがほのかに光る。',
 
     'trap.spike.name': 'トゲ地面', 'trap.spike.desc': '近づくと地面からトゲが飛び出す。跳び越えるか、上の道を行こう。',
     'trap.fakeCoin.name': '偽コイン', 'trap.fakeCoin.desc': '真っ赤なコインは偽物。触ると大変なことに。本物は温かい金色。',

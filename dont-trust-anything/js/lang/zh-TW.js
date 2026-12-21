@@ -93,6 +93,9 @@
     'intro.title.ruins': '藤蔓與古石',
     'intro.title.space': '星雲與隕石',
     'intro.title.tech': '霓虹實驗室',
+    'intro.title.sky': '雲上與彩虹',
+    'intro.title.abyss': '發光的深井',
+    'intro.title.cave': '鐘乳石洞窟',
 
     'pause.title': '暫停中',
     'pause.sub': '陷阱們也暫停了，但它們還在原地等你。',
@@ -257,6 +260,9 @@
     'env.ruins.name': '遺址', 'env.ruins.tag': '藤蔓與古石', 'env.ruins.hazard': '蝙蝠', 'env.ruins.desc': '被藤蔓輕輕蓋住的古代石台，安靜又古老。',
     'env.space.name': '宇宙', 'env.space.tag': '星雲與隕石', 'env.space.hazard': '小飛碟', 'env.space.desc': '漂浮在星雲裡的隕石平台，四周滿是星星。',
     'env.tech.name': '科技世界', 'env.tech.tag': '霓虹實驗室', 'env.tech.hazard': '無人機', 'env.tech.desc': '全息霓虹的實驗室，地板亮得像會發光。',
+    'env.sky.name': '天際', 'env.sky.tag': '雲上與彩虹', 'env.sky.hazard': '風箏', 'env.sky.desc': '軟綿綿的雲海鋪滿天際，彩虹橫跨遠方，風裡飄著小小的紙鳶。',
+    'env.abyss.name': '深淵', 'env.abyss.tag': '發光的深井', 'env.abyss.hazard': '幽火', 'env.abyss.desc': '深不見底的幽藍深淵，發光的晶石在暗湧裡靜靜閃爍。',
+    'env.cave.name': '洞穴', 'env.cave.tag': '鐘乳石洞窟', 'env.cave.hazard': '螢火蟲', 'env.cave.desc': '佈滿鐘乳石的暖色洞穴，螢火蟲與蘑菇在岩壁間微微發光。',
 
     'trap.spike.name': '突刺地面', 'trap.spike.desc': '走到附近，地面突然冒出尖刺。跳過去，或者走上面的路。',
     'trap.fakeCoin.name': '假金幣', 'trap.fakeCoin.desc': '紫紅色的硬幣是假的，碰到就會倒大楣。真金幣是暖金色的。',

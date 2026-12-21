@@ -93,6 +93,9 @@
     'intro.title.ruins': 'Vines & ancient stone',
     'intro.title.space': 'Nebula & asteroids',
     'intro.title.tech': 'Neon lab',
+    'intro.title.sky': 'Clouds & rainbows',
+    'intro.title.abyss': 'Glowing depths',
+    'intro.title.cave': 'Stalactite caves',
 
     'pause.title': 'Paused',
     'pause.sub': 'The traps are paused too, but they are still waiting right where they were.',
@@ -257,6 +260,9 @@
     'env.ruins.name': 'Ruins', 'env.ruins.tag': 'Vines & ancient stone', 'env.ruins.hazard': 'Bat', 'env.ruins.desc': 'Ancient stone platforms softly covered in vines, quiet and very old.',
     'env.space.name': 'Cosmos', 'env.space.tag': 'Nebula & asteroids', 'env.space.hazard': 'Little UFO', 'env.space.desc': 'Asteroid platforms floating in a nebula, surrounded by stars.',
     'env.tech.name': 'Tech World', 'env.tech.tag': 'Neon lab', 'env.tech.hazard': 'Drone', 'env.tech.desc': 'A holographic neon lab where the floor seems to glow.',
+    'env.sky.name': 'Skyline', 'env.sky.tag': 'Clouds & rainbows', 'env.sky.hazard': 'Kite', 'env.sky.desc': "Fluffy seas of clouds stretch to the horizon, a rainbow far away and little kites drifting in the breeze.",
+    'env.abyss.name': 'Abyss', 'env.abyss.tag': 'Glowing depths', 'env.abyss.hazard': "Will-o'-wisp", 'env.abyss.desc': "A fathomless blue abyss where glowing crystals shimmer quietly in the dark current.",
+    'env.cave.name': 'Cavern', 'env.cave.tag': 'Stalactite caves', 'env.cave.hazard': 'Glowbug', 'env.cave.desc': "A warm cave full of stalactites, with fireflies and mushrooms glowing softly on the rock walls.",
 
     'trap.spike.name': 'Spike Ground', 'trap.spike.desc': 'Spikes burst out of the ground when you get close. Jump over them or take the route above.',
     'trap.fakeCoin.name': 'Fake Coin', 'trap.fakeCoin.desc': 'Crimson coins are fake and bring bad luck on contact. Real coins are warm gold.',

@@ -93,6 +93,9 @@
     'intro.title.ruins': 'Ranken & alte Steine',
     'intro.title.space': 'Nebel & Asteroiden',
     'intro.title.tech': 'Neonlabor',
+    'intro.title.sky': 'Wolken & Regenbogen',
+    'intro.title.abyss': 'Leuchtender Schacht',
+    'intro.title.cave': 'Stalaktitenhöhle',
 
     'pause.title': 'Pausiert',
     'pause.sub': 'Die Fallen pausieren auch, aber sie warten brav an Ort und Stelle auf dich.',
@@ -257,6 +260,9 @@
     'env.ruins.name': 'Ruinen', 'env.ruins.tag': 'Ranken & alte Steine', 'env.ruins.hazard': 'Fledermaus', 'env.ruins.desc': 'Von Ranken überwachsene alte Steinplattformen, still und sehr alt.',
     'env.space.name': 'Kosmos', 'env.space.tag': 'Nebel & Asteroiden', 'env.space.hazard': 'Kleines UFO', 'env.space.desc': 'Asteroidenplattformen in einem Nebel, ringsherum Sterne.',
     'env.tech.name': 'Tech-Welt', 'env.tech.tag': 'Neonlabor', 'env.tech.hazard': 'Drohne', 'env.tech.desc': 'Ein holografisches Neonlabor, dessen Boden selbst zu leuchten scheint.',
+    'env.sky.name': 'Himmel', 'env.sky.tag': 'Wolken & Regenbogen', 'env.sky.hazard': 'Drachen', 'env.sky.desc': "Ein weiches Wolkenmeer bis zum Horizont, ein Regenbogen in der Ferne und kleine Drachen im Wind.",
+    'env.abyss.name': 'Abgrund', 'env.abyss.tag': 'Leuchtender Schacht', 'env.abyss.hazard': 'Irrlicht', 'env.abyss.desc': "Ein bodenloser blauer Abgrund, in dem leuchtende Kristalle in der dunklen Strömung schimmern.",
+    'env.cave.name': 'Höhle', 'env.cave.tag': 'Stalaktitenhöhle', 'env.cave.hazard': 'Glühwürmchen', 'env.cave.desc': "Eine warme Höhle voller Stalaktiten, in der Glühwürmchen und Pilze sanft an den Wänden leuchten.",
 
     'trap.spike.name': 'Stachelboden', 'trap.spike.desc': 'Kommst du näher, schießen Stacheln aus dem Boden. Spring drüber oder nimm den Weg oben.',
     'trap.fakeCoin.name': 'Falsche Münze', 'trap.fakeCoin.desc': 'Karmesinrote Münzen sind falsch und bringen bei Berührung Unglück. Echte sind warmes Gold.',

@@ -93,6 +93,9 @@
     'intro.title.ruins': 'Liane e pietre antiche',
     'intro.title.space': 'Nebulosa e asteroidi',
     'intro.title.tech': 'Laboratorio neon',
+    'intro.title.sky': 'Nuvole e arcobaleno',
+    'intro.title.abyss': 'Pozzo luminoso',
+    'intro.title.cave': 'Grotta di stalattiti',
 
     'pause.title': 'In pausa',
     'pause.sub': 'Anche le trappole sono in pausa, ma ti aspettano buone buone al loro posto.',
@@ -257,6 +260,9 @@
     'env.ruins.name': 'Rovine', 'env.ruins.tag': 'Liane e pietre antiche', 'env.ruins.hazard': 'Pipistrello', 'env.ruins.desc': 'Antiche piattaforme di pietra coperte di liane, silenziose e antichissime.',
     'env.space.name': 'Cosmo', 'env.space.tag': 'Nebulosa e asteroidi', 'env.space.hazard': 'Piccolo UFO', 'env.space.desc': 'Piattaforme d’asteroide in una nebulosa, circondate di stelle.',
     'env.tech.name': 'Mondo tech', 'env.tech.tag': 'Laboratorio neon', 'env.tech.hazard': 'Drone', 'env.tech.desc': 'Un laboratorio olografico dove anche il pavimento sembra brillare.',
+    'env.sky.name': 'Cielo', 'env.sky.tag': 'Nuvole e arcobaleno', 'env.sky.hazard': 'Aquilone', 'env.sky.desc': "Un morbido mare di nuvole riempie il cielo, con un arcobaleno lontano e piccoli aquiloni nel vento.",
+    'env.abyss.name': 'Abisso', 'env.abyss.tag': 'Pozzo luminoso', 'env.abyss.hazard': 'Fuoco fatuo', 'env.abyss.desc': "Un abisso blu senza fondo dove cristalli luminosi brillano nella corrente scura.",
+    'env.cave.name': 'Caverna', 'env.cave.tag': 'Grotta di stalattiti', 'env.cave.hazard': 'Lucciola', 'env.cave.desc': "Una caverna calda piena di stalattiti, con lucciole e funghi che brillano dolcemente sulle pareti.",
 
     'trap.spike.name': 'Suolo spinoso', 'trap.spike.desc': 'Quando ti avvicini, dal terreno spuntano gli aculei. Saltali o passa dal percorso di sopra.',
     'trap.fakeCoin.name': 'Moneta falsa', 'trap.fakeCoin.desc': 'Le monete cremisi sono finte e portano sfortuna al contatto. Quelle vere sono d’oro caldo.',
