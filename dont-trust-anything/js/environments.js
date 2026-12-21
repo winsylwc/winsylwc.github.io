@@ -774,6 +774,54 @@
         fill(ctx, 'rgba(120,160,130,0.65)');
         U.circle(ctx, bx + 78, by + 22, 8); fill(ctx, 'rgba(255,236,170,0.85)');
       }
+      // marble statues on pedestals, standing between the tall windows
+      off = -(camX * 0.16 % 460);
+      for (let i = -1; i < 5; i++) {
+        const sx = off + i * 460 + 320;
+        ctx.save(); ctx.globalAlpha = 0.22; ctx.fillStyle = '#6B5538';
+        ctx.beginPath(); ctx.ellipse(sx, 562, 34, 6, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+        // stepped stone plinth
+        ctx.fillStyle = '#C6BCA8'; ctx.fillRect(sx - 26, 536, 52, 24);
+        ctx.fillStyle = '#E2D9C6'; ctx.fillRect(sx - 31, 528, 62, 9);
+        ctx.fillStyle = '#B4A88F'; ctx.fillRect(sx - 31, 558, 62, 4);
+        // draped marble body
+        ctx.beginPath(); ctx.moveTo(sx - 20, 528); ctx.lineTo(sx - 16, 468);
+        ctx.quadraticCurveTo(sx - 12, 448, sx - 5, 446); ctx.lineTo(sx + 6, 446);
+        ctx.quadraticCurveTo(sx + 15, 452, sx + 17, 470); ctx.lineTo(sx + 21, 528); ctx.closePath();
+        fill(ctx, lin(ctx, sx - 20, 446, sx + 20, 528, [[0, '#FBF8F0'], [0.5, '#DED6C4'], [1, '#A99F89']]), 'rgba(120,105,80,0.55)', 1.8);
+        ctx.beginPath(); ctx.moveTo(sx - 9, 466); ctx.quadraticCurveTo(sx - 2, 490, sx - 7, 524);
+        ctx.moveTo(sx + 8, 466); ctx.quadraticCurveTo(sx + 2, 492, sx + 9, 524);
+        stroke(ctx, 'rgba(130,115,90,0.4)', 1.8);
+        ctx.beginPath(); ctx.moveTo(sx - 15, 462); ctx.quadraticCurveTo(sx - 27, 478, sx - 20, 502); stroke(ctx, '#EDE5D5', 6);
+        ctx.beginPath(); ctx.moveTo(sx + 15, 462); ctx.quadraticCurveTo(sx + 26, 480, sx + 19, 500); stroke(ctx, '#EDE5D5', 6);
+        // head, hair and neck
+        ctx.fillStyle = '#DCD3C0'; ctx.fillRect(sx - 4, 443, 8, 8);
+        U.ellipse(ctx, sx + 1, 430, 13, 15, 0); fill(ctx, rad(ctx, sx - 4, 423, 1, sx + 1, 430, 17, [[0, '#FFFDF6'], [1, '#C7BDAA']]), 'rgba(120,105,80,0.5)', 1.6);
+        ctx.beginPath(); ctx.arc(sx + 1, 426, 13, Math.PI * 1.04, Math.PI * 1.96); stroke(ctx, '#C4BAA6', 5);
+        U.ellipse(ctx, sx - 4, 424, 4, 2.4, -0.4); fill(ctx, 'rgba(255,255,255,0.5)');
+        // small brass plaque on the plinth
+        U.rr(ctx, sx - 12, 542, 24, 10, 2); fill(ctx, '#C9A05E', '#7A5A30', 1);
+        ctx.fillStyle = 'rgba(90,65,35,0.7)'; ctx.fillRect(sx - 8, 545, 16, 1.5); ctx.fillRect(sx - 8, 548, 11, 1.5);
+      }
+      // glass display cases with blue-and-white porcelain vases and bronze ware
+      off = -(camX * 0.16 % 460);
+      for (let i = -1; i < 5; i++) {
+        const vx = off + i * 460 + 90;
+        U.rr(ctx, vx, 470, 100, 90, 4); fill(ctx, 'rgba(215,235,240,0.3)', 'rgba(150,175,180,0.65)', 2);
+        ctx.fillStyle = '#B99A6E'; ctx.fillRect(vx - 4, 556, 108, 6);
+        ctx.fillStyle = '#A58558'; ctx.fillRect(vx + 16, 550, 68, 5);
+        // porcelain vase
+        ctx.beginPath(); ctx.moveTo(vx + 44, 490); ctx.lineTo(vx + 39, 504);
+        ctx.quadraticCurveTo(vx + 22, 516, vx + 27, 548); ctx.lineTo(vx + 63, 548);
+        ctx.quadraticCurveTo(vx + 68, 516, vx + 51, 504); ctx.lineTo(vx + 46, 490); ctx.closePath();
+        fill(ctx, lin(ctx, vx + 27, 490, vx + 63, 548, [[0, '#FBF8EC'], [1, '#CFDCE8']]), '#7E97B4', 1.8);
+        ctx.strokeStyle = '#3F6BA4'; ctx.lineWidth = 2.8;
+        ctx.beginPath(); ctx.moveTo(vx + 28, 534); ctx.quadraticCurveTo(vx + 45, 542, vx + 62, 534); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(vx + 31, 518); ctx.quadraticCurveTo(vx + 45, 524, vx + 59, 518); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(vx + 45, 526); ctx.quadraticCurveTo(vx + 40, 534, vx + 45, 540); ctx.quadraticCurveTo(vx + 50, 534, vx + 45, 526); ctx.stroke();
+        ctx.fillStyle = '#3F6BA4'; ctx.fillRect(vx + 42, 486, 6, 6);
+        ctx.fillStyle = 'rgba(255,255,255,0.35)'; ctx.fillRect(vx + 7, 476, 8, 78);
+      }
       // velvet ropes / barriers along the bottom
       off = -(camX * 0.32 % 420);
       for (let i = -1; i < 5; i++) {
@@ -789,31 +837,85 @@
       sunGlow(ctx, 1040, 130, 200, '#FFF0C0', 0.75);
       U.circle(ctx, 1040, 130, 46); fill(ctx, '#FFF6DA');
       for (let i = 0; i < 3; i++) cloud(ctx, wrap(i * 500 + 200 - camX * 0.04 + t * 3, 1500) - 120, 120 + i * 34, 0.8, '#FFFFFF', 0.6);
-      // far mountain silhouettes (ink-wash style)
       hill(ctx, 470, 30, 0.0038, 1.1 + camX * 0.0004, 'rgba(150,120,130,0.35)');
-      // red palace wall with golden glazed roof, repeating across the back
-      let off = -(camX * 0.14 % 620);
-      for (let i = -1; i < 4; i++) {
-        const bx = off + i * 620;
-        // wall
-        ctx.fillStyle = lin(ctx, 0, 400, 0, 620, [[0, '#D9604C'], [1, '#A83B2E']]); ctx.fillRect(bx, 400, 620, 220);
-        // roof with upturned eaves
-        ctx.beginPath(); ctx.moveTo(bx - 30, 400); ctx.quadraticCurveTo(bx + 310, 300, bx + 650, 400);
-        ctx.quadraticCurveTo(bx + 620, 372, bx + 310, 356); ctx.quadraticCurveTo(bx, 372, bx - 30, 400); ctx.closePath();
-        fill(ctx, lin(ctx, 0, 340, 0, 400, [[0, '#F0B24E'], [1, '#C9873A']]), 'rgba(120,60,25,0.5)', 2);
-        ctx.beginPath(); ctx.moveTo(bx - 30, 400); ctx.quadraticCurveTo(bx - 20, 378, bx + 12, 386); stroke(ctx, '#E8A23E', 5);
-        ctx.beginPath(); ctx.moveTo(bx + 650, 400); ctx.quadraticCurveTo(bx + 640, 378, bx + 608, 386); stroke(ctx, '#E8A23E', 5);
-        // roof ridge ornaments
-        U.circle(ctx, bx + 310, 344, 9); fill(ctx, '#FFD98A');
-        U.circle(ctx, bx + 60, 372, 5); fill(ctx, '#FFE0A0'); U.circle(ctx, bx + 560, 372, 5); fill(ctx, '#FFE0A0');
-        // lattice windows
-        for (let k = 0; k < 4; k++) {
-          const wx = bx + 70 + k * 140, wy = 452;
-          U.rr(ctx, wx, wy, 72, 110, 4); fill(ctx, 'rgba(60,35,30,0.6)', '#E8C07A', 3);
-          ctx.strokeStyle = 'rgba(232,192,122,0.7)'; ctx.lineWidth = 2;
-          for (let a = 1; a < 4; a++) { ctx.beginPath(); ctx.moveTo(wx + a * 18, wy); ctx.lineTo(wx + a * 18, wy + 110); ctx.stroke(); }
-          for (let b = 1; b < 5; b++) { ctx.beginPath(); ctx.moveTo(wx, wy + b * 22); ctx.lineTo(wx + 72, wy + b * 22); ctx.stroke(); }
+
+      // A sweeping glazed-tile hip roof with upturned eaves, ridge beasts and tile ribs.
+      const roof = (x, ridgeY, halfW, y0, y1) => {
+        ctx.beginPath();
+        ctx.moveTo(x - halfW - 26, y1); ctx.quadraticCurveTo(x, y0, x + halfW + 26, y1);
+        ctx.quadraticCurveTo(x + halfW - 12, y1 + 22, x, y1 + 16);
+        ctx.quadraticCurveTo(x - halfW + 12, y1 + 22, x - halfW - 26, y1); ctx.closePath();
+        fill(ctx, lin(ctx, 0, y0 - 6, 0, y1 + 22, [[0, '#F8D574'], [0.5, '#E0A23E'], [1, '#B2701F']]), 'rgba(118,56,20,0.55)', 2);
+        ctx.save(); ctx.globalAlpha = 0.38;
+        for (let k = -6; k <= 6; k++) {
+          const tx = x + k * (halfW / 6);
+          ctx.beginPath(); ctx.moveTo(x + k * 7, y0 + 4); ctx.quadraticCurveTo(tx, y1 - 8, tx, y1 + 13);
+          stroke(ctx, '#9A601C', 1.5);
         }
+        ctx.restore();
+        ctx.beginPath(); ctx.moveTo(x - halfW * 0.72, ridgeY); ctx.lineTo(x + halfW * 0.72, ridgeY); stroke(ctx, '#8A5218', 6);
+        [x - halfW * 0.72, x + halfW * 0.72].forEach(rx => { U.circle(ctx, rx, ridgeY - 7, 7); fill(ctx, '#C88A32', '#7E4A14', 1.4); });
+        for (let k = 0; k < 4; k++) { U.circle(ctx, x - halfW * 0.55 + k * 19, ridgeY - 3, 2.6); fill(ctx, '#F0C46A'); }
+        ctx.beginPath(); ctx.moveTo(x - halfW - 26, y1); ctx.quadraticCurveTo(x - halfW - 34, y1 - 12, x - halfW - 8, y1 - 14); stroke(ctx, '#F0B24E', 4);
+        ctx.beginPath(); ctx.moveTo(x + halfW + 26, y1); ctx.quadraticCurveTo(x + halfW + 34, y1 - 12, x + halfW + 8, y1 - 14); stroke(ctx, '#F0B24E', 4);
+      };
+
+      let off = -(camX * 0.14 % 680);
+      for (let i = -1; i < 4; i++) {
+        const bx = off + i * 680 + 40;
+        // main vermilion wall
+        ctx.fillStyle = lin(ctx, 0, 430, 0, 556, [[0, '#D9604C'], [1, '#A83B2E']]); ctx.fillRect(bx, 430, 592, 126);
+        ctx.fillStyle = 'rgba(255,190,150,0.14)'; ctx.fillRect(bx, 434, 592, 6);
+        // gilded lattice windows
+        for (let k = 0; k < 3; k++) {
+          const wx = bx + 40 + k * 180, wy = 462;
+          U.rr(ctx, wx, wy, 92, 88, 4); fill(ctx, 'rgba(60,32,26,0.65)', '#E8C07A', 3);
+          ctx.strokeStyle = 'rgba(232,192,122,0.8)'; ctx.lineWidth = 2;
+          for (let a = 1; a < 5; a++) { ctx.beginPath(); ctx.moveTo(wx + a * 18, wy); ctx.lineTo(wx + a * 18, wy + 88); ctx.stroke(); }
+          for (let b = 1; b < 5; b++) { ctx.beginPath(); ctx.moveTo(wx, wy + b * 18); ctx.lineTo(wx + 92, wy + b * 18); ctx.stroke(); }
+        }
+        // grand gate with rows of golden studs and ring handles
+        const gx = bx + 250, gy = 460;
+        ctx.fillStyle = '#B2372A'; ctx.fillRect(gx, gy, 92, 96);
+        ctx.strokeStyle = '#E0B85A'; ctx.lineWidth = 3; ctx.strokeRect(gx, gy, 92, 96);
+        for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) { U.circle(ctx, gx + 12 + c * 23, gy + 13 + r * 25, 3.6); fill(ctx, '#ECC25E'); }
+        U.circle(ctx, gx + 30, gy + 62, 7); fill(ctx, '#E0B85A', '#8A5A1E', 2);
+        U.circle(ctx, gx + 62, gy + 62, 7); fill(ctx, '#E0B85A', '#8A5A1E', 2);
+        // painted dougong frieze under the eaves
+        ctx.fillStyle = '#3F7E86'; ctx.fillRect(bx, 414, 592, 16);
+        ctx.fillStyle = '#C9A03E'; ctx.fillRect(bx, 414, 592, 3); ctx.fillRect(bx, 427, 592, 3);
+        for (let k = 0; k < 11; k++) {
+          const px = bx + 18 + k * 54;
+          ctx.fillStyle = '#5AA79A'; ctx.fillRect(px, 418, 16, 9);
+          ctx.fillStyle = '#E0B85A'; ctx.fillRect(px + 4, 420, 8, 4);
+        }
+        // lower wide roof, then the raised upper storey with its own roof
+        roof(bx + 296, 322, 320, 332, 392);
+        ctx.fillStyle = '#C0503E'; ctx.fillRect(bx + 138, 308, 316, 24);
+        for (let k = 0; k < 4; k++) {
+          const wx = bx + 166 + k * 74, wy = 312;
+          U.rr(ctx, wx, wy, 50, 14, 2); fill(ctx, 'rgba(50,28,22,0.6)', '#E8C07A', 1.5);
+        }
+        roof(bx + 296, 258, 224, 268, 306);
+        // white marble terrace with a balustrade of carved posts
+        ctx.fillStyle = '#EDE2CE'; ctx.fillRect(bx - 24, 556, 640, 50);
+        ctx.fillStyle = 'rgba(150,130,105,0.4)'; ctx.fillRect(bx - 24, 566, 640, 3); ctx.fillRect(bx - 24, 588, 640, 3);
+        ctx.fillStyle = '#F6EFE0'; ctx.fillRect(bx - 28, 548, 648, 10);
+        for (let px = bx - 14; px < bx + 610; px += 44) {
+          ctx.fillStyle = '#F7F1E4'; ctx.fillRect(px, 520, 9, 30);
+          U.circle(ctx, px + 4.5, 518, 5.5); fill(ctx, '#FFF9EC');
+        }
+        ctx.fillStyle = 'rgba(255,255,255,0.6)'; ctx.fillRect(bx - 24, 544, 640, 4);
+      }
+      // carved huabiao columns standing in front
+      off = -(camX * 0.2 % 640);
+      for (let i = -1; i < 4; i++) {
+        const hx = off + i * 640 + 300;
+        ctx.fillStyle = '#EFE6D4'; ctx.fillRect(hx - 6, 452, 12, 110);
+        ctx.fillStyle = 'rgba(150,130,105,0.35)'; ctx.fillRect(hx + 2, 452, 4, 110);
+        ctx.fillStyle = '#E8DCC6'; ctx.fillRect(hx - 16, 446, 32, 8);
+        ctx.beginPath(); ctx.arc(hx, 462, 14, Math.PI * 1.1, Math.PI * 1.9); stroke(ctx, '#D8C8AC', 4);
+        U.circle(ctx, hx, 442, 8); fill(ctx, '#F4ECDD', '#C9B89C', 1.5);
       }
       // hanging red lanterns in the foreground
       off = -(camX * 0.26 % 340);
