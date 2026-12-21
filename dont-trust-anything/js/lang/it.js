@@ -96,6 +96,9 @@
     'intro.title.sky': 'Nuvole e arcobaleno',
     'intro.title.abyss': 'Pozzo luminoso',
     'intro.title.cave': 'Grotta di stalattiti',
+    'intro.title.music': 'Una melodia viva',
+    'intro.title.museum': 'Reperti che si muovono',
+    'intro.title.palace': 'Muri vermigli',
 
     'pause.title': 'In pausa',
     'pause.sub': 'Anche le trappole sono in pausa, ma ti aspettano buone buone al loro posto.',
@@ -261,8 +264,11 @@
     'env.space.name': 'Cosmo', 'env.space.tag': 'Nebulosa e asteroidi', 'env.space.hazard': 'Piccolo UFO', 'env.space.desc': 'Piattaforme d’asteroide in una nebulosa, circondate di stelle.',
     'env.tech.name': 'Mondo tech', 'env.tech.tag': 'Laboratorio neon', 'env.tech.hazard': 'Drone', 'env.tech.desc': 'Un laboratorio olografico dove anche il pavimento sembra brillare.',
     'env.sky.name': 'Cielo', 'env.sky.tag': 'Nuvole e arcobaleno', 'env.sky.hazard': 'Aeroplanino', 'env.sky.desc': 'Un morbido mare di nuvole riempie il cielo, con un arcobaleno lontano e aeroplanini che volano tra le nuvole.',
-    'env.abyss.name': 'Abisso', 'env.abyss.tag': 'Pozzo luminoso', 'env.abyss.hazard': 'Pipistrello dell abisso', 'env.abyss.desc': 'Un abisso blu senza fondo dove pipistrelli e cristalli luminosi brillano nella corrente scura.',
+    'env.abyss.name': 'Abisso', 'env.abyss.tag': 'Pozzo luminoso', 'env.abyss.hazard': 'Fuoco fatuo', 'env.abyss.desc': 'Un abisso blu senza fondo dove fuochi fatui e cristalli luminosi brillano nella corrente scura.',
     'env.cave.name': 'Caverna', 'env.cave.tag': 'Grotta di stalattiti', 'env.cave.hazard': 'Lucciola', 'env.cave.desc': "Una caverna calda piena di stalattiti, con lucciole e funghi che brillano dolcemente sulle pareti.",
+    'env.music.name': 'Mondo musicale', 'env.music.tag': 'Una melodia viva', 'env.music.hazard': 'Nota musicale', 'env.music.desc': 'I pentagrammi scorrono sotto i piedi mentre note colorate saltano nell\'aria.',
+    'env.museum.name': 'Museo', 'env.museum.tag': 'Reperti che si muovono', 'env.museum.hazard': 'Reperto vivo', 'env.museum.desc': 'Una galleria calda piena di cornici e vetrine, dove i reperti prendono vita di notte.',
+    'env.palace.name': 'Palazzo cinese', 'env.palace.tag': 'Muri vermigli', 'env.palace.hazard': 'Lanterna rossa', 'env.palace.desc': 'Muri vermigli e tegole smaltate dorate, con lanterne rosse che dondolano sotto le gronde.',
 
     'trap.spike.name': 'Suolo spinoso', 'trap.spike.desc': 'Quando ti avvicini, dal terreno spuntano gli aculei. Saltali o passa dal percorso di sopra.',
     'trap.fakeCoin.name': 'Moneta falsa', 'trap.fakeCoin.desc': 'Le monete cremisi sono finte e portano sfortuna al contatto. Quelle vere sono d’oro caldo.',

@@ -96,6 +96,9 @@
     'intro.title.sky': 'Nubes y arcoíris',
     'intro.title.abyss': 'Pozo luminoso',
     'intro.title.cave': 'Cueva de estalactitas',
+    'intro.title.music': 'Una melodía viva',
+    'intro.title.museum': 'Exhibiciones que se mueven',
+    'intro.title.palace': 'Muros bermellón',
 
     'pause.title': 'En pausa',
     'pause.sub': 'Las trampas también descansan, pero te esperan quietecitas en su sitio.',
@@ -261,8 +264,11 @@
     'env.space.name': 'Cosmos', 'env.space.tag': 'Nebulosa y asteroides', 'env.space.hazard': 'Ovni pequeño', 'env.space.desc': 'Plataformas de asteroide flotando en una nebulosa, rodeadas de estrellas.',
     'env.tech.name': 'Mundo tecnológico', 'env.tech.tag': 'Laboratorio neón', 'env.tech.hazard': 'Dron', 'env.tech.desc': 'Un laboratorio holográfico donde el suelo parece brillar.',
     'env.sky.name': 'Cielo', 'env.sky.tag': 'Nubes y arcoíris', 'env.sky.hazard': 'Avioncito', 'env.sky.desc': 'Un mar de nubes esponjosas llena el cielo, con un arcoíris a lo lejos y avioncitos surcando las nubes.',
-    'env.abyss.name': 'Abismo', 'env.abyss.tag': 'Pozo luminoso', 'env.abyss.hazard': 'Murciélago del abismo', 'env.abyss.desc': 'Un abismo azul sin fondo donde murciélagos y cristales brillantes parpadean en la corriente oscura.',
+    'env.abyss.name': 'Abismo', 'env.abyss.tag': 'Pozo luminoso', 'env.abyss.hazard': 'Fuego fatuo', 'env.abyss.desc': 'Un abismo azul sin fondo donde fuegos fatuos y cristales brillantes parpadean en la corriente oscura.',
     'env.cave.name': 'Caverna', 'env.cave.tag': 'Cueva de estalactitas', 'env.cave.hazard': 'Luciérnaga', 'env.cave.desc': "Una cueva cálida llena de estalactitas, con luciérnagas y hongos brillando suavemente en las paredes.",
+    'env.music.name': 'Mundo musical', 'env.music.tag': 'Una melodía viva', 'env.music.hazard': 'Nota musical', 'env.music.desc': 'Pentagramas fluyen bajo tus pies mientras notas de colores saltan en el aire.',
+    'env.museum.name': 'Museo', 'env.museum.tag': 'Exhibiciones que se mueven', 'env.museum.hazard': 'Exhibito vivo', 'env.museum.desc': 'Una galería cálida llena de marcos y vitrinas donde las piezas cobran vida de noche.',
+    'env.palace.name': 'Palacio chino', 'env.palace.tag': 'Muros bermellón', 'env.palace.hazard': 'Farolillo rojo', 'env.palace.desc': 'Muros bermellón y tejas vidriadas doradas, con farolillos rojos bajo los aleros.',
 
     'trap.spike.name': 'Suelo con pinchos', 'trap.spike.desc': 'Cuando te acercas, salen pinchos del suelo. Sáltalos o ve por el camino de arriba.',
     'trap.fakeCoin.name': 'Moneda falsa', 'trap.fakeCoin.desc': 'Las monedas carmesí son falsas y dan muy mala suerte al tocarlas. Las de verdad son de dorado cálido.',

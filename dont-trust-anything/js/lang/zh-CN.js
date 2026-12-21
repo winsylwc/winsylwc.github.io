@@ -96,6 +96,9 @@
     'intro.title.sky': '云上与彩虹',
     'intro.title.abyss': '发光的深井',
     'intro.title.cave': '钟乳石洞窟',
+    'intro.title.music': '跃动的乐章',
+    'intro.title.museum': '会动的展品',
+    'intro.title.palace': '朱墙琉璃瓦',
 
     'pause.title': '暂停中',
     'pause.sub': '陷阱们也暂停了，但它们还在原地等你。',
@@ -261,8 +264,11 @@
     'env.space.name': '宇宙', 'env.space.tag': '星云与陨石', 'env.space.hazard': '小飞碟', 'env.space.desc': '漂浮在星云里的陨石平台，四周满是星星。',
     'env.tech.name': '科技世界', 'env.tech.tag': '霓虹实验室', 'env.tech.hazard': '无人机', 'env.tech.desc': '全息霓虹的实验室，地板亮得像会发光。',
     'env.sky.name': '天际', 'env.sky.tag': '云上与彩虹', 'env.sky.hazard': '小飞机', 'env.sky.desc': '软绵绵的云海铺满天际，彩虹横跨远方，小飞机在云里穿梭。',
-    'env.abyss.name': '深渊', 'env.abyss.tag': '发光的深井', 'env.abyss.hazard': '深渊蝠', 'env.abyss.desc': '深不见底的幽蓝深渊，发光的蝙蝠与晶石在暗涌里静静闪烁。',
+    'env.abyss.name': '深渊', 'env.abyss.tag': '发光的深井', 'env.abyss.hazard': '幽火', 'env.abyss.desc': '深不见底的幽蓝深渊，幽火与晶石在暗涌里静静闪烁。',
     'env.cave.name': '洞穴', 'env.cave.tag': '钟乳石洞窟', 'env.cave.hazard': '萤火虫', 'env.cave.desc': '布满钟乳石的暖色洞穴，萤火虫与蘑菇在岩壁间微微发光。',
+    'env.music.name': '音乐世界', 'env.music.tag': '跃动的乐章', 'env.music.hazard': '音符', 'env.music.desc': '五线谱在脚下流动，彩色音符在半空中跳跃的交响世界。',
+    'env.museum.name': '博物馆', 'env.museum.tag': '会动的展品', 'env.museum.hazard': '活展品', 'env.museum.desc': '暖色展厅里摆满画框与展柜，展品会在夜里悄悄动起来。',
+    'env.palace.name': '中式宫殿', 'env.palace.tag': '朱墙琉璃瓦', 'env.palace.hazard': '红灯笼', 'env.palace.desc': '朱红宫墙配上金色琉璃瓦，红灯笼在飞檐下轻轻摇晃。',
 
     'trap.spike.name': '突刺地面', 'trap.spike.desc': '走到附近，地面突然冒出尖刺。跳过去，或者走上面的路。',
     'trap.fakeCoin.name': '假金币', 'trap.fakeCoin.desc': '紫红色的硬币是假的，碰到就会倒大霉。真金币是暖金色的。',

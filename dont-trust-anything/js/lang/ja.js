@@ -96,6 +96,9 @@
     'intro.title.sky': '雲と虹',
     'intro.title.abyss': '光る深井戸',
     'intro.title.cave': '鍾乳石の洞窟',
+    'intro.title.music': '躍動する楽章',
+    'intro.title.museum': '動き出す展示品',
+    'intro.title.palace': '朱塗りの壁',
 
     'pause.title': '一時停止中',
     'pause.sub': 'トラップも休憩中。でもその場でちゃんと待ってる。',
@@ -261,8 +264,11 @@
     'env.space.name': '宇宙', 'env.space.tag': '星雲と隕石', 'env.space.hazard': '小さなUFO', 'env.space.desc': '星雲に浮かぶ隕石の足場。周りは星でいっぱい。',
     'env.tech.name': 'テックワールド', 'env.tech.tag': 'ネオンラボ', 'env.tech.hazard': 'ドローン', 'env.tech.desc': 'ホログラムのネオンラボ。床まで光っているようです。',
     'env.sky.name': 'スカイライン', 'env.sky.tag': '雲と虹', 'env.sky.hazard': '小さな飛行機', 'env.sky.desc': 'ふわふわの雲海が空いっぱいに広がり、遠くに虹、小さな飛行機が雲の中を飛ぶ。',
-    'env.abyss.name': '深淵', 'env.abyss.tag': '光る深井戸', 'env.abyss.hazard': '深淵コウモリ', 'env.abyss.desc': '底の見えない青い深淵。光るコウモリと結晶が暗い流れの中で静かにきらめく。',
+    'env.abyss.name': '深淵', 'env.abyss.tag': '光る深井戸', 'env.abyss.hazard': '鬼火', 'env.abyss.desc': '底の見えない青い深淵。鬼火と結晶が暗い流れの中で静かにきらめく。',
     'env.cave.name': '洞窟', 'env.cave.tag': '鍾乳石の洞窟', 'env.cave.hazard': 'ホタル', 'env.cave.desc': '鍾乳石だらけの暖かい洞窟。岩壁でホタルとキノコがほのかに光る。',
+    'env.music.name': '音楽の世界', 'env.music.tag': '躍動する楽章', 'env.music.hazard': '音符', 'env.music.desc': '足元を流れる五線譜と、空中で跳ねるカラフルな音符の交響世界。',
+    'env.museum.name': '博物館', 'env.museum.tag': '動き出す展示品', 'env.museum.hazard': '生きた展示品', 'env.museum.desc': '額縁とショーケースが並ぶ暖かな展示室。夜になると展示品が動き出す。',
+    'env.palace.name': '中国宮殿', 'env.palace.tag': '朱塗りの壁', 'env.palace.hazard': '赤提灯', 'env.palace.desc': '朱塗りの壁と金色の瑠璃瓦、軒下で赤提灯が揺れている。',
 
     'trap.spike.name': 'トゲ地面', 'trap.spike.desc': '近づくと地面からトゲが飛び出す。跳び越えるか、上の道を行こう。',
     'trap.fakeCoin.name': '偽コイン', 'trap.fakeCoin.desc': '真っ赤なコインは偽物。触ると大変なことに。本物は温かい金色。',

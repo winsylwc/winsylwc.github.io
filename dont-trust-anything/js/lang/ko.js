@@ -96,6 +96,9 @@
     'intro.title.sky': '구름과 무지개',
     'intro.title.abyss': '빛나는 우물',
     'intro.title.cave': '종유석 동굴',
+    'intro.title.music': '춤추는 악장',
+    'intro.title.museum': '움직이는 전시품',
+    'intro.title.palace': '주황 담장',
 
     'pause.title': '일시정지',
     'pause.sub': '함정들도 쉬는 중이에요. 하지만 그 자리에서 그대로 기다리고 있죠.',
@@ -261,8 +264,11 @@
     'env.space.name': '우주', 'env.space.tag': '성운과 운석', 'env.space.hazard': '작은 UFO', 'env.space.desc': '성운에 떠 있는 운석 발판, 사방이 별로 가득합니다.',
     'env.tech.name': '테크 월드', 'env.tech.tag': '네온 연구실', 'env.tech.hazard': '드론', 'env.tech.desc': '홀로그램 네온 연구실, 바닥까지 빛나는 듯해요.',
     'env.sky.name': '하늘', 'env.sky.tag': '구름과 무지개', 'env.sky.hazard': '작은 비행기', 'env.sky.desc': '폭신한 구름 바다가 하늘 가득하고, 멀리 무지개, 작은 비행기가 구름 사이를 날아간다.',
-    'env.abyss.name': '심연', 'env.abyss.tag': '빛나는 우물', 'env.abyss.hazard': '심연 박쥐', 'env.abyss.desc': '끝없이 깊은 푸른 심연, 빛나는 박쥐와 수정이 어두운 물결 속에서 조용히 반짝인다.',
+    'env.abyss.name': '심연', 'env.abyss.tag': '빛나는 우물', 'env.abyss.hazard': '도깨비불', 'env.abyss.desc': '끝없이 깊은 푸른 심연, 도깨비불과 수정이 어두운 물결 속에서 조용히 반짝인다.',
     'env.cave.name': '동굴', 'env.cave.tag': '종유석 동굴', 'env.cave.hazard': '반딧불이', 'env.cave.desc': '종유석 가득한 따뜻한 동굴, 벽에서 반딧불이와 버섯이 희미하게 빛난다.',
+    'env.music.name': '음악 세계', 'env.music.tag': '춤추는 악장', 'env.music.hazard': '음표', 'env.music.desc': '발밑으로 흐르는 오선지와 공중에서 뛰노는 알록달록한 음표의 교향 세계.',
+    'env.museum.name': '박물관', 'env.museum.tag': '움직이는 전시품', 'env.museum.hazard': '살아있는 전시품', 'env.museum.desc': '액자와 진열장으로 가득한 따뜻한 전시실, 밤이 되면 전시품이 몰래 움직인다.',
+    'env.palace.name': '중국 궁전', 'env.palace.tag': '주황 담장', 'env.palace.hazard': '붉은 등', 'env.palace.desc': '주황 담장과 금색 유리 기와, 처마 아래 붉은 등이 흔들린다.',
 
     'trap.spike.name': '가시 바닥', 'trap.spike.desc': '가까이 가면 바닥에서 가시가 솟아요. 뛰어넘거나 위쪽 길로 가세요.',
     'trap.fakeCoin.name': '가짜 코인', 'trap.fakeCoin.desc': '진홍색 코인은 가짜예요. 닿으면 큰일 나요. 진짜는 따뜻한 금색이에요.',

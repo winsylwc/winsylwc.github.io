@@ -96,6 +96,9 @@
     'intro.title.sky': 'Wolken & Regenbogen',
     'intro.title.abyss': 'Leuchtender Schacht',
     'intro.title.cave': 'Stalaktitenhöhle',
+    'intro.title.music': 'Eine lebendige Melodie',
+    'intro.title.museum': 'Exponate, die sich bewegen',
+    'intro.title.palace': 'Zinnoberrote Mauern',
 
     'pause.title': 'Pausiert',
     'pause.sub': 'Die Fallen pausieren auch, aber sie warten brav an Ort und Stelle auf dich.',
@@ -261,8 +264,11 @@
     'env.space.name': 'Kosmos', 'env.space.tag': 'Nebel & Asteroiden', 'env.space.hazard': 'Kleines UFO', 'env.space.desc': 'Asteroidenplattformen in einem Nebel, ringsherum Sterne.',
     'env.tech.name': 'Tech-Welt', 'env.tech.tag': 'Neonlabor', 'env.tech.hazard': 'Drohne', 'env.tech.desc': 'Ein holografisches Neonlabor, dessen Boden selbst zu leuchten scheint.',
     'env.sky.name': 'Himmel', 'env.sky.tag': 'Wolken & Regenbogen', 'env.sky.hazard': 'Kleines Flugzeug', 'env.sky.desc': 'Ein weiches Wolkenmeer bis zum Horizont, ein Regenbogen in der Ferne und kleine Flugzeuge zwischen den Wolken.',
-    'env.abyss.name': 'Abgrund', 'env.abyss.tag': 'Leuchtender Schacht', 'env.abyss.hazard': 'Abgrundfledermaus', 'env.abyss.desc': 'Ein bodenloser blauer Abgrund, in dem leuchtende Fledermäuse und Kristalle in der dunklen Strömung schimmern.',
+    'env.abyss.name': 'Abgrund', 'env.abyss.tag': 'Leuchtender Schacht', 'env.abyss.hazard': 'Irrlicht', 'env.abyss.desc': 'Ein bodenloser blauer Abgrund, in dem Irrlichter und Kristalle in der dunklen Strömung schimmern.',
     'env.cave.name': 'Höhle', 'env.cave.tag': 'Stalaktitenhöhle', 'env.cave.hazard': 'Glühwürmchen', 'env.cave.desc': "Eine warme Höhle voller Stalaktiten, in der Glühwürmchen und Pilze sanft an den Wänden leuchten.",
+    'env.music.name': 'Musikwelt', 'env.music.tag': 'Eine lebendige Melodie', 'env.music.hazard': 'Musiknote', 'env.music.desc': 'Notenlinien fließen unter deinen Füßen, während bunte Noten durch die Luft springen.',
+    'env.museum.name': 'Museum', 'env.museum.tag': 'Exponate, die sich bewegen', 'env.museum.hazard': 'Lebendes Exponat', 'env.museum.desc': 'Eine warme Galerie voller Rahmen und Vitrinen, in der die Exponate nachts zum Leben erwachen.',
+    'env.palace.name': 'Chinesischer Palast', 'env.palace.tag': 'Zinnoberrote Mauern', 'env.palace.hazard': 'Rote Laterne', 'env.palace.desc': 'Zinnoberrote Mauern und goldene glasierte Ziegel, mit roten Laternen unter den Dachrinnen.',
 
     'trap.spike.name': 'Stachelboden', 'trap.spike.desc': 'Kommst du näher, schießen Stacheln aus dem Boden. Spring drüber oder nimm den Weg oben.',
     'trap.fakeCoin.name': 'Falsche Münze', 'trap.fakeCoin.desc': 'Karmesinrote Münzen sind falsch und bringen bei Berührung Unglück. Echte sind warmes Gold.',

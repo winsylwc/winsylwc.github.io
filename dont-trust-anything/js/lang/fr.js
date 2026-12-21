@@ -96,6 +96,9 @@
     'intro.title.sky': 'Nuages & arcs-en-ciel',
     'intro.title.abyss': 'Puits lumineux',
     'intro.title.cave': 'Grotte à stalactites',
+    'intro.title.music': 'Une mélodie vivante',
+    'intro.title.museum': 'Expositions qui bougent',
+    'intro.title.palace': 'Murs vermeil',
 
     'pause.title': 'En pause',
     'pause.sub': 'Les pièges aussi font une pause, mais ils t’attendent bien sagement.',
@@ -261,8 +264,11 @@
     'env.space.name': 'Cosmos', 'env.space.tag': 'Nébuleuse & astéroïdes', 'env.space.hazard': 'Petit OVNI', 'env.space.desc': 'Des plateformes d’astéroïdes dans une nébuleuse, entourées d’étoiles.',
     'env.tech.name': 'Monde tech', 'env.tech.tag': 'Labo néon', 'env.tech.hazard': 'Drone', 'env.tech.desc': 'Un laboratoire holographique où le sol semble lumineux.',
     'env.sky.name': 'Ciel', 'env.sky.tag': 'Nuages & arcs-en-ciel', 'env.sky.hazard': 'Petit avion', 'env.sky.desc': 'Une mer de nuages moelleux à perte de vue, un arc-en-ciel au loin et de petits avions filant entre les nuages.',
-    'env.abyss.name': 'Abîme', 'env.abyss.tag': 'Puits lumineux', 'env.abyss.hazard': 'Chauve-souris des abîmes', 'env.abyss.desc': 'Un abîme bleu sans fond où chauves-souris et cristaux lumineux scintillent dans le courant sombre.',
+    'env.abyss.name': 'Abîme', 'env.abyss.tag': 'Puits lumineux', 'env.abyss.hazard': 'Feu follet', 'env.abyss.desc': 'Un abîme bleu sans fond où feux follets et cristaux scintillent dans le courant sombre.',
     'env.cave.name': 'Caverne', 'env.cave.tag': 'Grotte à stalactites', 'env.cave.hazard': 'Luciole', 'env.cave.desc': "Une caverne chaude pleine de stalactites, où lucioles et champignons luisent doucement sur les parois.",
+    'env.music.name': 'Monde musical', 'env.music.tag': 'Une mélodie vivante', 'env.music.hazard': 'Note de musique', 'env.music.desc': 'Des portées coulent sous vos pieds tandis que des notes colorées sautent dans les airs.',
+    'env.museum.name': 'Musée', 'env.museum.tag': 'Expositions qui bougent', 'env.museum.hazard': 'Exhibit vivant', 'env.museum.desc': 'Une galerie chaleureuse pleine de cadres et de vitrines, où les pièces s\'animent la nuit.',
+    'env.palace.name': 'Palais chinois', 'env.palace.tag': 'Murs vermeil', 'env.palace.hazard': 'Lanterne rouge', 'env.palace.desc': 'Des murs vermeil et des tuiles émaillées dorées, avec des lanternes rouges sous les avant-toits.',
 
     'trap.spike.name': 'Sol à pointes', 'trap.spike.desc': 'Quand tu approches, des pointes jaillissent du sol. Saute par-dessus ou prends le chemin du haut.',
     'trap.fakeCoin.name': 'Fausse pièce', 'trap.fakeCoin.desc': 'Les pièces pourpres sont fausses et portent malheur au contact. Les vraies sont d’un doré chaud.',

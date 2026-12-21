@@ -96,6 +96,9 @@
     'intro.title.sky': 'Clouds & rainbows',
     'intro.title.abyss': 'Glowing depths',
     'intro.title.cave': 'Stalactite caves',
+    'intro.title.music': 'A living melody',
+    'intro.title.museum': 'Exhibits that move',
+    'intro.title.palace': 'Vermilion walls',
 
     'pause.title': 'Paused',
     'pause.sub': 'The traps are paused too, but they are still waiting right where they were.',
@@ -261,8 +264,11 @@
     'env.space.name': 'Cosmos', 'env.space.tag': 'Nebula & asteroids', 'env.space.hazard': 'Little UFO', 'env.space.desc': 'Asteroid platforms floating in a nebula, surrounded by stars.',
     'env.tech.name': 'Tech World', 'env.tech.tag': 'Neon lab', 'env.tech.hazard': 'Drone', 'env.tech.desc': 'A holographic neon lab where the floor seems to glow.',
     'env.sky.name': 'Skyline', 'env.sky.tag': 'Clouds & rainbows', 'env.sky.hazard': 'Little Plane', 'env.sky.desc': 'Fluffy seas of clouds stretch to the horizon, a rainbow far away and little planes zipping through the clouds.',
-    'env.abyss.name': 'Abyss', 'env.abyss.tag': 'Glowing depths', 'env.abyss.hazard': 'Abyss Bat', 'env.abyss.desc': 'A fathomless blue abyss where glowing bats and crystals shimmer quietly in the dark current.',
+    'env.abyss.name': 'Abyss', 'env.abyss.tag': 'Glowing depths', 'env.abyss.hazard': 'Will-o\'-wisp', 'env.abyss.desc': 'A fathomless blue abyss where wisps and crystals shimmer quietly in the dark current.',
     'env.cave.name': 'Cavern', 'env.cave.tag': 'Stalactite caves', 'env.cave.hazard': 'Glowbug', 'env.cave.desc': "A warm cave full of stalactites, with fireflies and mushrooms glowing softly on the rock walls.",
+    'env.music.name': 'Music World', 'env.music.tag': 'A living melody', 'env.music.hazard': 'Musical Note', 'env.music.desc': 'Staff lines flow beneath your feet while colourful notes leap through the air.',
+    'env.museum.name': 'Museum', 'env.museum.tag': 'Exhibits that move', 'env.museum.hazard': 'Living Exhibit', 'env.museum.desc': 'A warm gallery full of frames and display cases, where exhibits come alive at night.',
+    'env.palace.name': 'Chinese Palace', 'env.palace.tag': 'Vermilion walls', 'env.palace.hazard': 'Red Lantern', 'env.palace.desc': 'Vermilion walls and golden glazed tiles, with red lanterns swaying under the eaves.',
 
     'trap.spike.name': 'Spike Ground', 'trap.spike.desc': 'Spikes burst out of the ground when you get close. Jump over them or take the route above.',
     'trap.fakeCoin.name': 'Fake Coin', 'trap.fakeCoin.desc': 'Crimson coins are fake and bring bad luck on contact. Real coins are warm gold.',

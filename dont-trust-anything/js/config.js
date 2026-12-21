@@ -130,8 +130,11 @@
     ['space', '宇宙', 'COSMOS', '🪐', '星云与陨石', '小飞碟', 'ufo', '#B49CFF', '#FF9EDB', 'linear-gradient(135deg,#E4D9FF,#FFD9F2)', '漂浮在星云里的陨石平台，四周满是星星。'],
     ['tech', '科技世界', 'TECH WORLD', '⚡', '霓虹实验室', '无人机', 'drone', '#5FE3F0', '#FF7EDB', 'linear-gradient(135deg,#D5F6FF,#E9DBFF)', '全息霓虹的实验室，地板亮得像会发光。'],
     ['sky', '天际', 'SKYLINE', '🌤', '云上与彩虹', '小飞机', 'plane', '#9FD8FF', '#FFC6E8', 'linear-gradient(135deg,#CDEEFF,#FBE1F4)', '软绵绵的云海铺满天际，彩虹横跨远方，小飞机在云里穿梭。'],
-    ['abyss', '深渊', 'ABYSS', '🕳', '发光的深井', '深渊蝠', 'abyssbat', '#A98BFF', '#4FE0D0', 'linear-gradient(135deg,#3D2A70,#163A54)', '深不见底的幽蓝深渊，发光的蝙蝠与晶石在暗涌里静静闪烁。'],
-    ['cave', '洞穴', 'CAVERN', '🦇', '钟乳石洞窟', '萤火虫', 'glowbug', '#F3C77E', '#8FE0B8', 'linear-gradient(135deg,#5A4438,#2E3B42)', '布满钟乳石的暖色洞穴，萤火虫与蘑菇在岩壁间微微发光。']
+    ['abyss', '深渊', 'ABYSS', '🕳', '发光的深井', '幽火', 'wisp', '#A98BFF', '#4FE0D0', 'linear-gradient(135deg,#3D2A70,#163A54)', '深不见底的幽蓝深渊，幽火与晶石在暗涌里静静闪烁。'],
+    ['cave', '洞穴', 'CAVERN', '🦇', '钟乳石洞窟', '萤火虫', 'glowbug', '#F3C77E', '#8FE0B8', 'linear-gradient(135deg,#5A4438,#2E3B42)', '布满钟乳石的暖色洞穴，萤火虫与蘑菇在岩壁间微微发光。'],
+    ['music', '音乐世界', 'MUSIC WORLD', '🎵', '跃动的乐章', '音符', 'note', '#C4A1FF', '#FFB3D1', 'linear-gradient(135deg,#EDE0FF,#FFE0EE)', '五线谱在脚下流动，彩色音符在半空中跳跃的交响世界。'],
+    ['museum', '博物馆', 'MUSEUM', '🏛', '会动的展品', '活展品', 'exhibit', '#E8C07A', '#A8C8E8', 'linear-gradient(135deg,#F6E8CE,#DCE6F2)', '暖色展厅里摆满画框与展柜，展品会在夜里悄悄动起来。'],
+    ['palace', '中式宫殿', 'PALACE', '🏯', '朱墙琉璃瓦', '红灯笼', 'lantern', '#FF9E8A', '#FFD98A', 'linear-gradient(135deg,#FFDCCF,#FFEBC2)', '朱红宫墙配上金色琉璃瓦，红灯笼在飞檐下轻轻摇晃。']
   ];
   const ENVS = ENV_RAW.map(function (r) {
     const id = r[0];
