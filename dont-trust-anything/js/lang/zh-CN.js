@@ -260,8 +260,8 @@
     'env.ruins.name': '遗址', 'env.ruins.tag': '藤蔓与古石', 'env.ruins.hazard': '蝙蝠', 'env.ruins.desc': '被藤蔓轻轻盖住的古代石台，安静又古老。',
     'env.space.name': '宇宙', 'env.space.tag': '星云与陨石', 'env.space.hazard': '小飞碟', 'env.space.desc': '漂浮在星云里的陨石平台，四周满是星星。',
     'env.tech.name': '科技世界', 'env.tech.tag': '霓虹实验室', 'env.tech.hazard': '无人机', 'env.tech.desc': '全息霓虹的实验室，地板亮得像会发光。',
-    'env.sky.name': '天际', 'env.sky.tag': '云上与彩虹', 'env.sky.hazard': '风鸢', 'env.sky.desc': '软绵绵的云海铺满天际，彩虹横跨远方，风里飘着小小的纸鸢。',
-    'env.abyss.name': '深渊', 'env.abyss.tag': '发光的深井', 'env.abyss.hazard': '幽火', 'env.abyss.desc': '深不见底的幽蓝深渊，发光的晶石在暗涌里静静闪烁。',
+    'env.sky.name': '天际', 'env.sky.tag': '云上与彩虹', 'env.sky.hazard': '小飞机', 'env.sky.desc': '软绵绵的云海铺满天际，彩虹横跨远方，小飞机在云里穿梭。',
+    'env.abyss.name': '深渊', 'env.abyss.tag': '发光的深井', 'env.abyss.hazard': '深渊蝠', 'env.abyss.desc': '深不见底的幽蓝深渊，发光的蝙蝠与晶石在暗涌里静静闪烁。',
     'env.cave.name': '洞穴', 'env.cave.tag': '钟乳石洞窟', 'env.cave.hazard': '萤火虫', 'env.cave.desc': '布满钟乳石的暖色洞穴，萤火虫与蘑菇在岩壁间微微发光。',
 
     'trap.spike.name': '突刺地面', 'trap.spike.desc': '走到附近，地面突然冒出尖刺。跳过去，或者走上面的路。',

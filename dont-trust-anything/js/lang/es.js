@@ -260,8 +260,8 @@
     'env.ruins.name': 'Ruinas', 'env.ruins.tag': 'Enredaderas y piedra', 'env.ruins.hazard': 'Murciélago', 'env.ruins.desc': 'Viejas plataformas de piedra cubiertas de enredaderas, silenciosas y antiguas.',
     'env.space.name': 'Cosmos', 'env.space.tag': 'Nebulosa y asteroides', 'env.space.hazard': 'Ovni pequeño', 'env.space.desc': 'Plataformas de asteroide flotando en una nebulosa, rodeadas de estrellas.',
     'env.tech.name': 'Mundo tecnológico', 'env.tech.tag': 'Laboratorio neón', 'env.tech.hazard': 'Dron', 'env.tech.desc': 'Un laboratorio holográfico donde el suelo parece brillar.',
-    'env.sky.name': 'Cielo', 'env.sky.tag': 'Nubes y arcoíris', 'env.sky.hazard': 'Cometa', 'env.sky.desc': "Un mar de nubes esponjosas llena el cielo, con un arcoíris a lo lejos y pequeñas cometas en el viento.",
-    'env.abyss.name': 'Abismo', 'env.abyss.tag': 'Pozo luminoso', 'env.abyss.hazard': 'Fuego fatuo', 'env.abyss.desc': "Un abismo azul sin fondo donde cristales brillantes parpadean en la corriente oscura.",
+    'env.sky.name': 'Cielo', 'env.sky.tag': 'Nubes y arcoíris', 'env.sky.hazard': 'Avioncito', 'env.sky.desc': 'Un mar de nubes esponjosas llena el cielo, con un arcoíris a lo lejos y avioncitos surcando las nubes.',
+    'env.abyss.name': 'Abismo', 'env.abyss.tag': 'Pozo luminoso', 'env.abyss.hazard': 'Murciélago del abismo', 'env.abyss.desc': 'Un abismo azul sin fondo donde murciélagos y cristales brillantes parpadean en la corriente oscura.',
     'env.cave.name': 'Caverna', 'env.cave.tag': 'Cueva de estalactitas', 'env.cave.hazard': 'Luciérnaga', 'env.cave.desc': "Una cueva cálida llena de estalactitas, con luciérnagas y hongos brillando suavemente en las paredes.",
 
     'trap.spike.name': 'Suelo con pinchos', 'trap.spike.desc': 'Cuando te acercas, salen pinchos del suelo. Sáltalos o ve por el camino de arriba.',

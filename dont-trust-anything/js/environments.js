@@ -1601,38 +1601,60 @@
       U.circle(ctx, 8, -4, 1.8); fill(ctx, '#FFE27A');
       // skids
       ctx.beginPath(); ctx.moveTo(-10, 12); ctx.lineTo(-12, 17); ctx.lineTo(12, 17); ctx.lineTo(10, 12); stroke(ctx, '#8FA6D9', 2.4);
-    } else if (kind === 'kite') {
-      // fluttering paper kite with a bowed tail
-      ctx.rotate(Math.sin(t * 5) * 0.14);
-      sunGlow(ctx, 0, 0, 36, '#FFF2C8', 0.35);
-      ctx.beginPath(); ctx.moveTo(0, -20); ctx.lineTo(19, 0); ctx.lineTo(0, 21); ctx.lineTo(-19, 0); ctx.closePath();
-      fill(ctx, lin(ctx, -19, -20, 19, 21, [[0, '#FFB3C6'], [0.5, '#FFE27A'], [1, '#9FD8FF']]), '#B77B95', 2.0);
-      ctx.beginPath(); ctx.moveTo(0, -20); ctx.lineTo(0, 21); ctx.moveTo(-19, 0); ctx.lineTo(19, 0); stroke(ctx, 'rgba(255,255,255,0.7)', 1.8);
-      ctx.beginPath(); ctx.moveTo(0, 21);
-      for (let k = 1; k <= 4; k++) ctx.quadraticCurveTo(k * 6 + Math.sin(t * 6 + k) * 6, 21 + k * 10, 0, 21 + k * 15);
-      stroke(ctx, 'rgba(255,255,255,0.85)', 1.6);
-      for (let k = 1; k <= 3; k++) {
-        const by = 21 + k * 15, bx = Math.sin(t * 6 + k) * 4;
-        U.ellipse(ctx, bx - 4, by, 4, 2.4, -0.5); fill(ctx, k % 2 ? '#FFB3C6' : '#9FD8FF');
-        U.ellipse(ctx, bx + 4, by, 4, 2.4, 0.5); fill(ctx, '#FFE27A');
-      }
-      U.ellipse(ctx, -6, -5, 4, 2.2, -0.5); fill(ctx, 'rgba(255,255,255,0.6)');
-    } else if (kind === 'wisp') {
-      // glowing will-o'-wisp with flame tendrils
-      ctx.save(); ctx.globalCompositeOperation = 'lighter'; sunGlow(ctx, 0, 0, 46, '#7FE6DC', 0.55); ctx.restore();
-      for (let k = 0; k < 5; k++) {
-        const ox = (k - 2) * 8;
-        ctx.beginPath(); ctx.moveTo(ox, 8);
-        ctx.bezierCurveTo(ox + Math.sin(t * 5 + k) * 12, 22, ox - Math.sin(t * 4 + k) * 10, 34, ox + Math.sin(t * 6 + k) * 8, 46);
-        stroke(ctx, k % 2 ? 'rgba(79,224,208,0.75)' : 'rgba(169,139,255,0.75)', 4);
-      }
-      U.ellipse(ctx, 0, 0, 17, 19, 0); fill(ctx, rad(ctx, -5, -6, 2, 0, 0, 22, [[0, '#FFFFFF'], [0.45, '#9FF5E6'], [1, '#6A63C8']]), '#4A5AA8', 1.8);
-      U.circle(ctx, -6, -3, 3.4); fill(ctx, '#23305E'); U.circle(ctx, 6, -3, 3.4); fill(ctx, '#23305E');
-      U.circle(ctx, -7, -4, 1.1); fill(ctx, '#FFFFFF'); U.circle(ctx, 5, -4, 1.1); fill(ctx, '#FFFFFF');
-      U.ellipse(ctx, 0, 7, 4, 2.4, 0); fill(ctx, 'rgba(255,255,255,0.55)');
+    } else if (kind === 'plane') {
+      // little pastel aeroplane, nose pointing left (it flies right-to-left)
+      ctx.rotate(Math.sin(t * 3) * 0.07);
+      ctx.save(); ctx.globalAlpha = 0.32; [-13, -3, 9].forEach(o => { ctx.beginPath(); ctx.moveTo(26, o); ctx.lineTo(52, o); stroke(ctx, '#FFFFFF', 3); }); ctx.restore();
+      // lower wing
+      ctx.beginPath(); ctx.moveTo(-4, -2); ctx.lineTo(-2, 20); ctx.lineTo(8, 20); ctx.lineTo(9, -2); ctx.closePath();
+      fill(ctx, lin(ctx, 0, 0, 0, 20, [[0, '#FFFFFF'], [1, '#BBD8F5']]), '#7E9EC4', 1.8);
+      // fuselage
+      U.ellipse(ctx, 0, 0, 24, 12, 0); fill(ctx, lin(ctx, 0, -12, 0, 12, [[0, '#FFFFFF'], [0.5, '#F3E2F6'], [1, '#B9C8EC']]), '#7E8FC4', 2.0);
+      // top wing across the body
+      ctx.beginPath(); ctx.moveTo(-8, -4); ctx.lineTo(-12, -13); ctx.lineTo(12, -13); ctx.lineTo(8, -4); ctx.closePath();
+      fill(ctx, lin(ctx, 0, -13, 0, -4, [[0, '#FFF0A8'], [1, '#F0C26E']]), '#B98A4E', 1.8);
+      // tail fin
+      ctx.beginPath(); ctx.moveTo(16, -2); ctx.lineTo(25, -16); ctx.lineTo(27, -3); ctx.closePath(); fill(ctx, '#FF9FB2', '#C46E86', 1.6);
+      ctx.beginPath(); ctx.moveTo(18, 3); ctx.lineTo(28, 6); ctx.lineTo(24, 10); ctx.closePath(); fill(ctx, '#FFC6D8', '#C46E86', 1.4);
+      // cockpit window
+      U.ellipse(ctx, -6, -2, 6, 5, 0); fill(ctx, rad(ctx, -8, -4, 0.6, -6, -2, 7, [[0, '#DFF8FF'], [1, '#6FB4DE']]), '#4C7FB0', 1.6);
+      U.ellipse(ctx, -8, -4, 2, 1.2, -0.5); fill(ctx, 'rgba(255,255,255,0.8)');
+      // spinning propeller at the nose (left)
+      ctx.save(); ctx.translate(-24, 0);
+      ctx.beginPath(); ctx.moveTo(0, -2); ctx.lineTo(0, 2); stroke(ctx, '#7E8FC4', 3);
+      const spin = Math.abs(Math.cos(t * 22));
+      U.ellipse(ctx, 0, 0, 2.5, 13 * spin + 2, 0); fill(ctx, 'rgba(255,214,120,0.8)', '#C48A3E', 1.2);
+      U.circle(ctx, 0, 0, 3); fill(ctx, '#FFE27A', '#B77B25', 1.2);
+      ctx.restore();
+      // stripe + gloss
+      ctx.fillStyle = 'rgba(255,145,170,0.85)'; ctx.fillRect(-6, 5, 22, 2.6);
+      U.ellipse(ctx, 2, -6, 9, 2.4, -0.15); fill(ctx, 'rgba(255,255,255,0.55)');
+    } else if (kind === 'abyssbat') {
+      // deep-sea bat: dark indigo wings with glowing cyan edges and eyes
+      const flap = Math.sin(t * 22) * 0.42;
+      sunGlow(ctx, 0, 0, 44, '#4FE0D0', 0.28);
+      [[-1, flap], [1, -flap]].forEach(w => {
+        ctx.save(); ctx.scale(w[0], 1); ctx.rotate(w[1]);
+        ctx.beginPath(); ctx.moveTo(4, -3);
+        ctx.quadraticCurveTo(20, -20, 42, -12); ctx.quadraticCurveTo(32, -6, 32, 3);
+        ctx.quadraticCurveTo(23, -2, 19, 8); ctx.quadraticCurveTo(13, 1, 8, 9); ctx.closePath();
+        fill(ctx, lin(ctx, 4, -16, 38, 8, [[0, '#4B4690'], [0.6, '#2C2568'], [1, '#161244']]), '#100D34', 1.8);
+        ctx.beginPath(); ctx.moveTo(9, -5); ctx.quadraticCurveTo(26, -16, 40, -11);
+        stroke(ctx, 'rgba(79,224,208,0.65)', 1.8);
+        ctx.restore();
+      });
+      U.ellipse(ctx, 0, 1, 14, 13, 0); fill(ctx, rad(ctx, -4, -3, 2, 0, 2, 16, [[0, '#7C77C8'], [0.6, '#433C8C'], [1, '#1D1A50']]), '#100D34', 2.0);
+      // ears
+      ctx.beginPath(); ctx.moveTo(-11, -8); ctx.lineTo(-14, -23); ctx.lineTo(-3, -11); ctx.closePath(); fill(ctx, '#3B347F', '#100D34', 1.6);
+      ctx.beginPath(); ctx.moveTo(11, -8); ctx.lineTo(14, -23); ctx.lineTo(3, -11); ctx.closePath(); fill(ctx, '#3B347F', '#100D34', 1.6);
+      // glowing eyes
+      sunGlow(ctx, -5, -2, 9, '#7FFFE8', 0.55); sunGlow(ctx, 5, -2, 9, '#7FFFE8', 0.55);
+      U.circle(ctx, -5, -2, 3.8); fill(ctx, '#8BFFF0'); U.circle(ctx, 5, -2, 3.8); fill(ctx, '#8BFFF0');
+      U.circle(ctx, -5, -2, 1.5); fill(ctx, '#123A52'); U.circle(ctx, 5, -2, 1.5); fill(ctx, '#123A52');
+      ctx.beginPath(); ctx.moveTo(-4, 7); ctx.lineTo(-2, 11); ctx.lineTo(0, 7); ctx.moveTo(2, 7); ctx.lineTo(4, 11); ctx.lineTo(6, 7); fill(ctx, '#CDEFFF');
     } else if (kind === 'glowbug') {
       // firefly with softly glowing abdomen and blurred wings
-      ctx.save(); ctx.globalCompositeOperation = 'lighter'; sunGlow(ctx, 6, 6, 30, '#FFD98A', 0.6); ctx.restore();
+      ctx.save(); ctx.globalCompositeOperation = 'lighter'; sunGlow(ctx, 6, 6, 40, '#FFD98A', 0.72); ctx.restore();
       const flap = Math.sin(t * 26);
       [-1, 1].forEach(s => {
         ctx.save(); ctx.translate(-3, -8); ctx.rotate(s * (0.5 + flap * 0.35));

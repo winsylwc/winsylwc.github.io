@@ -260,8 +260,8 @@
     'env.ruins.name': '유적', 'env.ruins.tag': '덩굴과 고대 석재', 'env.ruins.hazard': '박쥐', 'env.ruins.desc': '덩굴에 살짝 덮인 고대 석대, 조용하고 아주 오래된 곳.',
     'env.space.name': '우주', 'env.space.tag': '성운과 운석', 'env.space.hazard': '작은 UFO', 'env.space.desc': '성운에 떠 있는 운석 발판, 사방이 별로 가득합니다.',
     'env.tech.name': '테크 월드', 'env.tech.tag': '네온 연구실', 'env.tech.hazard': '드론', 'env.tech.desc': '홀로그램 네온 연구실, 바닥까지 빛나는 듯해요.',
-    'env.sky.name': '하늘', 'env.sky.tag': '구름과 무지개', 'env.sky.hazard': '연', 'env.sky.desc': '폭신한 구름 바다가 하늘 가득하고, 멀리 무지개, 바람에는 작은 연.',
-    'env.abyss.name': '심연', 'env.abyss.tag': '빛나는 우물', 'env.abyss.hazard': '도깨비불', 'env.abyss.desc': '끝없이 깊은 푸른 심연, 어두운 물결 속에서 빛나는 수정이 조용히 반짝인다.',
+    'env.sky.name': '하늘', 'env.sky.tag': '구름과 무지개', 'env.sky.hazard': '작은 비행기', 'env.sky.desc': '폭신한 구름 바다가 하늘 가득하고, 멀리 무지개, 작은 비행기가 구름 사이를 날아간다.',
+    'env.abyss.name': '심연', 'env.abyss.tag': '빛나는 우물', 'env.abyss.hazard': '심연 박쥐', 'env.abyss.desc': '끝없이 깊은 푸른 심연, 빛나는 박쥐와 수정이 어두운 물결 속에서 조용히 반짝인다.',
     'env.cave.name': '동굴', 'env.cave.tag': '종유석 동굴', 'env.cave.hazard': '반딧불이', 'env.cave.desc': '종유석 가득한 따뜻한 동굴, 벽에서 반딧불이와 버섯이 희미하게 빛난다.',
 
     'trap.spike.name': '가시 바닥', 'trap.spike.desc': '가까이 가면 바닥에서 가시가 솟아요. 뛰어넘거나 위쪽 길로 가세요.',

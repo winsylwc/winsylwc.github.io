@@ -260,8 +260,8 @@
     'env.ruins.name': 'Ruinen', 'env.ruins.tag': 'Ranken & alte Steine', 'env.ruins.hazard': 'Fledermaus', 'env.ruins.desc': 'Von Ranken überwachsene alte Steinplattformen, still und sehr alt.',
     'env.space.name': 'Kosmos', 'env.space.tag': 'Nebel & Asteroiden', 'env.space.hazard': 'Kleines UFO', 'env.space.desc': 'Asteroidenplattformen in einem Nebel, ringsherum Sterne.',
     'env.tech.name': 'Tech-Welt', 'env.tech.tag': 'Neonlabor', 'env.tech.hazard': 'Drohne', 'env.tech.desc': 'Ein holografisches Neonlabor, dessen Boden selbst zu leuchten scheint.',
-    'env.sky.name': 'Himmel', 'env.sky.tag': 'Wolken & Regenbogen', 'env.sky.hazard': 'Drachen', 'env.sky.desc': "Ein weiches Wolkenmeer bis zum Horizont, ein Regenbogen in der Ferne und kleine Drachen im Wind.",
-    'env.abyss.name': 'Abgrund', 'env.abyss.tag': 'Leuchtender Schacht', 'env.abyss.hazard': 'Irrlicht', 'env.abyss.desc': "Ein bodenloser blauer Abgrund, in dem leuchtende Kristalle in der dunklen Strömung schimmern.",
+    'env.sky.name': 'Himmel', 'env.sky.tag': 'Wolken & Regenbogen', 'env.sky.hazard': 'Kleines Flugzeug', 'env.sky.desc': 'Ein weiches Wolkenmeer bis zum Horizont, ein Regenbogen in der Ferne und kleine Flugzeuge zwischen den Wolken.',
+    'env.abyss.name': 'Abgrund', 'env.abyss.tag': 'Leuchtender Schacht', 'env.abyss.hazard': 'Abgrundfledermaus', 'env.abyss.desc': 'Ein bodenloser blauer Abgrund, in dem leuchtende Fledermäuse und Kristalle in der dunklen Strömung schimmern.',
     'env.cave.name': 'Höhle', 'env.cave.tag': 'Stalaktitenhöhle', 'env.cave.hazard': 'Glühwürmchen', 'env.cave.desc': "Eine warme Höhle voller Stalaktiten, in der Glühwürmchen und Pilze sanft an den Wänden leuchten.",
 
     'trap.spike.name': 'Stachelboden', 'trap.spike.desc': 'Kommst du näher, schießen Stacheln aus dem Boden. Spring drüber oder nimm den Weg oben.',

@@ -260,8 +260,8 @@
     'env.ruins.name': 'Ruines', 'env.ruins.tag': 'Lianes & pierres anciennes', 'env.ruins.hazard': 'Chauve-souris', 'env.ruins.desc': 'De vieilles dalles de pierre couvertes de lianes, calmes et très anciennes.',
     'env.space.name': 'Cosmos', 'env.space.tag': 'Nébuleuse & astéroïdes', 'env.space.hazard': 'Petit OVNI', 'env.space.desc': 'Des plateformes d’astéroïdes dans une nébuleuse, entourées d’étoiles.',
     'env.tech.name': 'Monde tech', 'env.tech.tag': 'Labo néon', 'env.tech.hazard': 'Drone', 'env.tech.desc': 'Un laboratoire holographique où le sol semble lumineux.',
-    'env.sky.name': 'Ciel', 'env.sky.tag': 'Nuages & arcs-en-ciel', 'env.sky.hazard': 'Cerf-volant', 'env.sky.desc': "Une mer de nuages moelleux à perte de vue, un arc-en-ciel au loin et de petits cerfs-volants dans le vent.",
-    'env.abyss.name': 'Abîme', 'env.abyss.tag': 'Puits lumineux', 'env.abyss.hazard': 'Feu follet', 'env.abyss.desc': "Un abîme bleu sans fond où des cristaux lumineux scintillent dans le courant sombre.",
+    'env.sky.name': 'Ciel', 'env.sky.tag': 'Nuages & arcs-en-ciel', 'env.sky.hazard': 'Petit avion', 'env.sky.desc': 'Une mer de nuages moelleux à perte de vue, un arc-en-ciel au loin et de petits avions filant entre les nuages.',
+    'env.abyss.name': 'Abîme', 'env.abyss.tag': 'Puits lumineux', 'env.abyss.hazard': 'Chauve-souris des abîmes', 'env.abyss.desc': 'Un abîme bleu sans fond où chauves-souris et cristaux lumineux scintillent dans le courant sombre.',
     'env.cave.name': 'Caverne', 'env.cave.tag': 'Grotte à stalactites', 'env.cave.hazard': 'Luciole', 'env.cave.desc': "Une caverne chaude pleine de stalactites, où lucioles et champignons luisent doucement sur les parois.",
 
     'trap.spike.name': 'Sol à pointes', 'trap.spike.desc': 'Quand tu approches, des pointes jaillissent du sol. Saute par-dessus ou prends le chemin du haut.',
